@@ -30,20 +30,20 @@ input[type=checkbox] {
 
     border-style: solid;
     border-width: var(--input-border-width);
-    border-color: hsl(var(--accent-back-hue), var(--accent-back-sat), var(--accent-back-lit), var(--accent-back-alp));
+    border-color: var(--accent-back);
 }
 
 input[type=radio]:checked,
 input[type=checkbox]:checked {
-    background: hsl(var(--accent-fore-hue), var(--accent-fore-sat), var(--accent-fore-lit), var(--accent-fore-alp));
+    background: var(--accent-fore);
 }
 
 input[type=radio]:disabled,
 input[type=checkbox]:disabled {
-    border-color: hsl(var(--mean-hue), var(--mean-sat), var(--mean-lit), 1);
+    border-color: var(--mean);
 }
 
 input[type=radio]:disabled:checked,
 input[type=checkbox]:disabled:checked {
-    background: hsl(var(--mean-hue), var(--mean-sat), var(--mean-lit), 0.3);
+    background: color-mix(in srgb, var(--mean) 30%, transparent);
 }

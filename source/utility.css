@@ -8,7 +8,7 @@ strong {
 }
 
 sub {
-    color: hsl(var(--mean-hue), var(--mean-sat), var(--mean-lit), var(--mean-alp));
+    color: var(--mean);
 }
 
 small {
@@ -43,9 +43,9 @@ s {
     border-width: var(--border-width);
     border-style: var(--border-style);
     border-radius: var(--border-radius);
-    border-color: hsl(var(--mean-hue), var(--mean-sat), var(--mean-lit), var(--mean-alp));
+    border-color: var(--mean);
 }
 
 .border-bottom {
-    border-bottom: 2px solid hsl(var(--mean-hue), var(--mean-sat), var(--mean-lit), var(--mean-alp));
+    border-bottom: 2px solid var(--mean);
 }

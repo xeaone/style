@@ -1,300 +1,3 @@
-@media (prefers-color-scheme: light) {
-
-    :root {
-
-        /* layer 0 */
-        --back-hue-0: 0deg;
-        --back-sat-0: 0%;
-        --back-lit-0: 95%;
-        --back-alp-0: 100%;
-
-        --mean-hue-0: 0deg;
-        --mean-sat-0: 0%;
-        --mean-lit-0: 30%;
-        --mean-alp-0: 100%;
-
-        --fore-hue-0: 0deg;
-        --fore-sat-0: 0%;
-        --fore-lit-0: 5%;
-        --fore-alp-0: 100%;
-        /* layer 0 */
-
-        /* layer 1 */
-        --back-hue-1: 0deg;
-        --back-sat-1: 0%;
-        --back-lit-1: 90%;
-        --back-alp-1: 100%;
-
-        --mean-hue-1: 0deg;
-        --mean-sat-1: 0%;
-        --mean-lit-1: 25%;
-        --mean-alp-1: 100%;
-
-        --fore-hue-1: 0deg;
-        --fore-sat-1: 0%;
-        --fore-lit-1: 10%;
-        --fore-alp-1: 100%;
-        /* layer 1 */
-
-        /* layer 2 */
-        --back-hue-2: 0deg;
-        --back-sat-2: 0%;
-        --back-lit-2: 90%;
-        --back-alp-2: 100%;
-
-        --mean-hue-2: 0deg;
-        --mean-sat-2: 0%;
-        --mean-lit-2: 50%;
-        --mean-alp-2: 100%;
-
-        --fore-hue-2: 0deg;
-        --fore-sat-2: 0%;
-        --fore-lit-2: 20%;
-        --fore-alp-2: 100%;
-        /* layer 2 */
-
-        /* layer 3 */
-        --back-hue-3: 0deg;
-        --back-sat-3: 0%;
-        --back-lit-3: 85%;
-        --back-alp-3: 100%;
-
-        --mean-hue-3: 0deg;
-        --mean-sat-3: 0%;
-        --mean-lit-3: 50%;
-        --mean-alp-3: 100%;
-
-        --fore-hue-3: 0deg;
-        --fore-sat-3: 0%;
-        --fore-lit-3: 15%;
-        --fore-alp-3: 100%;
-        /* layer 3 */
-
-        --red-back-hue: 0deg;
-        --red-back-sat: 50%;
-        --red-back-lit: 85%;
-        --red-back-alp: 100%;
-
-        --red-fore-hue: 0deg;
-        --red-fore-sat: 50%;
-        --red-fore-lit: 15%;
-        --red-fore-alp: 100%;
-
-        --orange-back-hue: 30deg;
-        --orange-back-sat: 50%;
-        --orange-back-lit: 80%;
-        --orange-back-alp: 100%;
-
-        --orange-fore-hue: 30deg;
-        --orange-fore-sat: 50%;
-        --orange-fore-lit: 20%;
-        --orange-fore-alp: 100%;
-
-        --yellow-back-hue: 50deg;
-        --yellow-back-sat: 50%;
-        --yellow-back-lit: 80%;
-        --yellow-back-alp: 100%;
-
-        --yellow-fore-hue: 50deg;
-        --yellow-fore-sat: 50%;
-        --yellow-fore-lit: 20%;
-        --yellow-fore-alp: 100%;
-
-        --green-back-hue: 150deg;
-        --green-back-sat: 50%;
-        --green-back-lit: 80%;
-        --green-back-alp: 100%;
-
-        --green-fore-hue: 150deg;
-        --green-fore-sat: 50%;
-        --green-fore-lit: 20%;
-        --green-fore-alp: 100%;
-
-        --blue-back-hue: 215deg;
-        --blue-back-sat: 50%;
-        --blue-back-lit: 80%;
-        --blue-back-alp: 100%;
-
-        --blue-fore-hue: 215deg;
-        --blue-fore-sat: 50%;
-        --blue-fore-lit: 20%;
-        --blue-fore-alp: 100%;
-
-        --purple-back-hue: 270deg;
-        --purple-back-sat: 50%;
-        --purple-back-lit: 80%;
-        --purple-back-alp: 100%;
-
-        --purple-fore-hue: 270deg;
-        --purple-fore-sat: 50%;
-        --purple-fore-lit: 20%;
-        --purple-fore-alp: 100%;
-
-        --pink-back-hue: 300deg;
-        --pink-back-sat: 50%;
-        --pink-back-lit: 80%;
-        --pink-back-alp: 100%;
-
-        --pink-fore-hue: 300deg;
-        --pink-fore-sat: 50%;
-        --pink-fore-lit: 20%;
-        --pink-fore-alp: 100%;
-
-        --backdrop-background: hsl(0deg, 0%, 30%, 50%);
-
-        color-scheme: light;
-    }
-}
-
-@media (prefers-color-scheme: dark) {
-
-    :root {
-
-        /* layer 0 */
-        --back-hue-0: 0deg;
-        --back-sat-0: 0%;
-        --back-lit-0: 5%;
-        --back-alp-0: 100%;
-
-        --mean-hue-0: 0deg;
-        --mean-sat-0: 0%;
-        --mean-lit-0: 65%;
-        --mean-alp-0: 100%;
-
-        --fore-hue-0: 0deg;
-        --fore-sat-0: 0%;
-        --fore-lit-0: 90%;
-        --fore-alp-0: 100%;
-        /* layer 0 */
-
-        /* layer 1 */
-        --back-hue-1: 0deg;
-        --back-sat-1: 0%;
-        --back-lit-1: 10%;
-        --back-alp-1: 100%;
-
-        --mean-hue-1: 0deg;
-        --mean-sat-1: 0%;
-        /* --mean-lit-1: 30%; */
-        --mean-lit-1: 65%;
-        --mean-alp-1: 100%;
-
-        --fore-hue-1: 0deg;
-        --fore-sat-1: 0%;
-        --fore-lit-1: 90%;
-        --fore-alp-1: 100%;
-        /* layer 1 */
-
-        /* layer 2 */
-        --back-hue-2: 0deg;
-        --back-sat-2: 0%;
-        --back-lit-2: 20%;
-        --back-alp-2: 100%;
-
-        --mean-hue-2: 0deg;
-        --mean-sat-2: 0%;
-        --mean-lit-2: 30%;
-        --mean-alp-2: 100%;
-
-        --fore-hue-2: 0deg;
-        --fore-sat-2: 0%;
-        --fore-lit-2: 90%;
-        --fore-alp-2: 100%;
-        /* layer 2 */
-
-        /* layer 3 */
-        --back-hue-3: 0deg;
-        --back-sat-3: 0%;
-        --back-lit-3: 30%;
-        --back-alp-3: 100%;
-
-        --mean-hue-3: 0deg;
-        --mean-sat-3: 0%;
-        --mean-lit-3: 20%;
-        --mean-alp-3: 100%;
-
-        --fore-hue-3: 0deg;
-        --fore-sat-3: 0%;
-        --fore-lit-3: 95%;
-        --fore-alp-3: 100%;
-        /* layer 3 */
-
-        --red-back-hue: 0deg;
-        --red-back-sat: 60%;
-        --red-back-lit: 15%;
-        --red-back-alp: 100%;
-
-        --red-fore-hue: 0deg;
-        --red-fore-sat: 60%;
-        --red-fore-lit: 85%;
-        --red-fore-alp: 100%;
-
-        --orange-back-hue: 30deg;
-        --orange-back-sat: 60%;
-        --orange-back-lit: 20%;
-        --orange-back-alp: 100%;
-
-        --orange-fore-hue: 30deg;
-        --orange-fore-sat: 60%;
-        --orange-fore-lit: 80%;
-        --orange-fore-alp: 100%;
-
-        --yellow-back-hue: 50deg;
-        --yellow-back-sat: 60%;
-        --yellow-back-lit: 20%;
-        --yellow-back-alp: 100%;
-
-        --yellow-fore-hue: 50deg;
-        --yellow-fore-sat: 60%;
-        --yellow-fore-lit: 80%;
-        --yellow-fore-alp: 100%;
-
-        --green-back-hue: 150deg;
-        --green-back-sat: 60%;
-        --green-back-lit: 20%;
-        --green-back-alp: 100%;
-
-        --green-fore-hue: 150deg;
-        --green-fore-sat: 60%;
-        --green-fore-lit: 80%;
-        --green-fore-alp: 100%;
-
-        --blue-back-hue: 215deg;
-        --blue-back-sat: 60%;
-        --blue-back-lit: 20%;
-        --blue-back-alp: 100%;
-
-        --blue-fore-hue: 215deg;
-        --blue-fore-sat: 60%;
-        --blue-fore-lit: 80%;
-        --blue-fore-alp: 100%;
-
-        --purple-back-hue: 270deg;
-        --purple-back-sat: 60%;
-        --purple-back-lit: 20%;
-        --purple-back-alp: 100%;
-
-        --purple-fore-hue: 270deg;
-        --purple-fore-sat: 60%;
-        --purple-fore-lit: 80%;
-        --purple-fore-alp: 100%;
-
-        --pink-back-hue: 300deg;
-        --pink-back-sat: 60%;
-        --pink-back-lit: 20%;
-        --pink-back-alp: 100%;
-
-        --pink-fore-hue: 300deg;
-        --pink-fore-sat: 60%;
-        --pink-fore-lit: 80%;
-        --pink-fore-alp: 100%;
-
-        --backdrop-background: hsl(0deg, 0%, 70%, 50%);
-
-        color-scheme: dark;
-    }
-}
-
 * {
 
     max-width: stretch;
@@ -307,72 +10,51 @@
 
 :root {
 
-    /* layer */
-    --back-hue: var(--back-hue-0);
-    --back-sat: var(--back-sat-0);
-    --back-lit: var(--back-lit-0);
-    --back-alp: var(--back-alp-0);
+    color-scheme: light dark;
 
-    --mean-hue: var(--mean-hue-0);
-    --mean-sat: var(--mean-sat-0);
-    --mean-lit: var(--mean-lit-0);
-    --mean-alp: var(--mean-alp-0);
+    --back-0: light-dark(hsl(0deg 0% 95%), hsl(0deg 0% 5%));
+    --mean-0: light-dark(hsl(0deg 0% 30%), hsl(0deg 0% 65%));
+    --fore-0: light-dark(hsl(0deg 0% 5%), hsl(0deg 0% 90%));
+    --back-1: light-dark(hsl(0deg 0% 90%), hsl(0deg 0% 10%));
+    --mean-1: light-dark(hsl(0deg 0% 25%), hsl(0deg 0% 65%));
+    --fore-1: light-dark(hsl(0deg 0% 10%), hsl(0deg 0% 90%));
+    --back-2: light-dark(hsl(0deg 0% 90%), hsl(0deg 0% 20%));
+    --mean-2: light-dark(hsl(0deg 0% 50%), hsl(0deg 0% 30%));
+    --fore-2: light-dark(hsl(0deg 0% 20%), hsl(0deg 0% 90%));
+    --back-3: light-dark(hsl(0deg 0% 85%), hsl(0deg 0% 30%));
+    --mean-3: light-dark(hsl(0deg 0% 50%), hsl(0deg 0% 20%));
+    --fore-3: light-dark(hsl(0deg 0% 15%), hsl(0deg 0% 95%));
 
-    --fore-hue: var(--fore-hue-0);
-    --fore-sat: var(--fore-sat-0);
-    --fore-lit: var(--fore-lit-0);
-    --fore-alp: var(--fore-alp-0);
+    --red-back: light-dark(hsl(0deg 50% 85%), hsl(0deg 60% 15%));
+    --red-fore: light-dark(hsl(0deg 50% 15%), hsl(0deg 60% 85%));
+    --orange-back: light-dark(hsl(30deg 50% 80%), hsl(30deg 60% 20%));
+    --orange-fore: light-dark(hsl(30deg 50% 20%), hsl(30deg 60% 80%));
+    --yellow-back: light-dark(hsl(50deg 50% 80%), hsl(50deg 60% 20%));
+    --yellow-fore: light-dark(hsl(50deg 50% 20%), hsl(50deg 60% 80%));
+    --green-back: light-dark(hsl(150deg 50% 80%), hsl(150deg 60% 20%));
+    --green-fore: light-dark(hsl(150deg 50% 20%), hsl(150deg 60% 80%));
+    --blue-back: light-dark(hsl(215deg 50% 80%), hsl(215deg 60% 20%));
+    --blue-fore: light-dark(hsl(215deg 50% 20%), hsl(215deg 60% 80%));
+    --purple-back: light-dark(hsl(270deg 50% 80%), hsl(270deg 60% 20%));
+    --purple-fore: light-dark(hsl(270deg 50% 20%), hsl(270deg 60% 80%));
+    --pink-back: light-dark(hsl(300deg 50% 80%), hsl(300deg 60% 20%));
+    --pink-fore: light-dark(hsl(300deg 50% 20%), hsl(300deg 60% 80%));
+    --backdrop-background: light-dark(hsl(0deg 0% 30% / 50%), hsl(0deg 0% 70% / 50%));
 
-    --accent-back-hue: var(--back-hue-3);
-    --accent-back-sat: var(--back-sat-3);
-    --accent-back-lit: var(--back-lit-3);
-    --accent-back-alp: var(--back-alp-3);
+    --back: var(--back-0);
+    --mean: var(--mean-0);
+    --fore: var(--fore-0);
+    --accent-back: var(--back-3);
+    --accent-fore: var(--fore-3);
 
-    --accent-fore-hue: var(--fore-hue-3);
-    --accent-fore-sat: var(--fore-sat-3);
-    --accent-fore-lit: var(--fore-lit-3);
-    --accent-fore-alp: var(--fore-alp-3);
-    /* layer */
-
-    --error-back-hue: var(--red-back-hue);
-    --error-back-sat: var(--red-back-sat);
-    --error-back-lit: var(--red-back-lit);
-    --error-back-alp: var(--red-back-alp);
-
-    --error-fore-hue: var(--red-fore-hue);
-    --error-fore-sat: var(--red-fore-sat);
-    --error-fore-lit: var(--red-fore-lit);
-    --error-fore-alp: var(--red-fore-alp);
-
-    --warn-back-hue: var(--yellow-back-hue);
-    --warn-back-sat: var(--yellow-back-sat);
-    --warn-back-lit: var(--yellow-back-lit);
-    --warn-back-alp: var(--yellow-back-alp);
-
-    --warn-fore-hue: var(--yellow-fore-hue);
-    --warn-fore-sat: var(--yellow-fore-sat);
-    --warn-fore-lit: var(--yellow-fore-lit);
-    --warn-fore-alp: var(--yellow-fore-alp);
-
-    --safe-back-hue: var(--blue-back-hue);
-    --safe-back-sat: var(--blue-back-sat);
-    --safe-back-lit: var(--blue-back-lit);
-    --safe-back-alp: var(--blue-back-alp);
-
-    --safe-fore-hue: var(--blue-fore-hue);
-    --safe-fore-sat: var(--blue-fore-sat);
-    --safe-fore-lit: var(--blue-fore-lit);
-    --safe-fore-alp: var(--blue-fore-alp);
-
-    --success-back-hue: var(--green-back-hue);
-    --success-back-sat: var(--green-back-sat);
-    --success-back-lit: var(--green-back-lit);
-    --success-back-alp: var(--green-back-alp);
-
-    --success-fore-hue: var(--green-fore-hue);
-    --success-fore-sat: var(--green-fore-sat);
-    --success-fore-lit: var(--green-fore-lit);
-    --success-fore-alp: var(--green-fore-alp);
+    --error-back: var(--red-back);
+    --error-fore: var(--red-fore);
+    --warn-back: var(--yellow-back);
+    --warn-fore: var(--yellow-fore);
+    --safe-back: var(--blue-back);
+    --safe-fore: var(--blue-fore);
+    --success-back: var(--green-back);
+    --success-fore: var(--green-fore);
 
     --transition:
         linear color 150ms,
@@ -440,8 +122,8 @@
     --progress-width: stretch;
     --progress-margin: 0.25rem;
     --progress-border-radius: var(--border-radius);
-    --progress-fore: hsl(var(--accent-fore-hue), var(--accent-fore-sat), var(--accent-fore-lit), var(--accent-fore-alp));
-    --progress-back: hsl(var(--accent-back-hue), var(--accent-back-sat), var(--accent-back-lit), var(--accent-back-alp));
+    --progress-fore: var(--accent-fore);
+    --progress-back: var(--accent-back);
     /* progress */
 
     --hr-height: 2px;
@@ -452,9 +134,9 @@
     font-size: var(--font-size);
     font-family: var(--font-family);
 
-    color: hsl(var(--fore-hue), var(--fore-sat), var(--fore-lit), var(--fore-alp));
-    background: hsl(var(--back-hue), var(--back-sat), var(--back-lit), var(--back-alp));
-    accent-color: hsl(var(--accent-hue), var(--accent-sat), var(--accent-lit), var(--accent-alp));
+    color: var(--fore);
+    background: var(--back);
+    accent-color: var(--accent-back);
 
     margin: 0;
     padding: 0;
@@ -462,7 +144,6 @@
     width: stretch;
     height: stretch;
 
-    color-scheme: light dark;
 }
 
 template,
@@ -491,124 +172,58 @@ template,
 */
 
 .accent-red {
-    --accent-back-hue: var(--red-back-hue);
-    --accent-back-sat: var(--red-back-sat);
-    --accent-back-lit: var(--red-back-lit);
-    --accent-back-alp: var(--red-back-alp);
-    --accent-fore-hue: var(--red-fore-hue);
-    --accent-fore-sat: var(--red-fore-sat);
-    --accent-fore-lit: var(--red-fore-lit);
-    --accent-fore-alp: var(--red-fore-alp);
+    --accent-back: var(--red-back);
+    --accent-fore: var(--red-fore);
 }
 
 .accent-orange {
-    --accent-back-hue: var(--orange-back-hue);
-    --accent-back-sat: var(--orange-back-sat);
-    --accent-back-lit: var(--orange-back-lit);
-    --accent-back-alp: var(--orange-back-alp);
-    --accent-fore-hue: var(--orange-fore-hue);
-    --accent-fore-sat: var(--orange-fore-sat);
-    --accent-fore-lit: var(--orange-fore-lit);
-    --accent-fore-alp: var(--orange-fore-alp);
+    --accent-back: var(--orange-back);
+    --accent-fore: var(--orange-fore);
 }
 
 .accent-yellow {
-    --accent-back-hue: var(--yellow-back-hue);
-    --accent-back-sat: var(--yellow-back-sat);
-    --accent-back-lit: var(--yellow-back-lit);
-    --accent-back-alp: var(--yellow-back-alp);
-    --accent-fore-hue: var(--yellow-fore-hue);
-    --accent-fore-sat: var(--yellow-fore-sat);
-    --accent-fore-lit: var(--yellow-fore-lit);
-    --accent-fore-alp: var(--yellow-fore-alp);
+    --accent-back: var(--yellow-back);
+    --accent-fore: var(--yellow-fore);
 }
 
 .accent-green {
-    --accent-back-hue: var(--green-back-hue);
-    --accent-back-sat: var(--green-back-sat);
-    --accent-back-lit: var(--green-back-lit);
-    --accent-back-alp: var(--green-back-alp);
-    --accent-fore-hue: var(--green-fore-hue);
-    --accent-fore-sat: var(--green-fore-sat);
-    --accent-fore-lit: var(--green-fore-lit);
-    --accent-fore-alp: var(--green-fore-alp);
+    --accent-back: var(--green-back);
+    --accent-fore: var(--green-fore);
 }
 
 .accent-blue {
-    --accent-back-hue: var(--blue-back-hue);
-    --accent-back-sat: var(--blue-back-sat);
-    --accent-back-lit: var(--blue-back-lit);
-    --accent-back-alp: var(--blue-back-alp);
-    --accent-fore-hue: var(--blue-fore-hue);
-    --accent-fore-sat: var(--blue-fore-sat);
-    --accent-fore-lit: var(--blue-fore-lit);
-    --accent-fore-alp: var(--blue-fore-alp);
+    --accent-back: var(--blue-back);
+    --accent-fore: var(--blue-fore);
 }
 
 .accent-purple {
-    --accent-back-hue: var(--purple-back-hue);
-    --accent-back-sat: var(--purple-back-sat);
-    --accent-back-lit: var(--purple-back-lit);
-    --accent-back-alp: var(--purple-back-alp);
-    --accent-fore-hue: var(--purple-fore-hue);
-    --accent-fore-sat: var(--purple-fore-sat);
-    --accent-fore-lit: var(--purple-fore-lit);
-    --accent-fore-alp: var(--purple-fore-alp);
+    --accent-back: var(--purple-back);
+    --accent-fore: var(--purple-fore);
 }
 
 .accent-pink {
-    --accent-back-hue: var(--pink-back-hue);
-    --accent-back-sat: var(--pink-back-sat);
-    --accent-back-lit: var(--pink-back-lit);
-    --accent-back-alp: var(--pink-back-alp);
-    --accent-fore-hue: var(--pink-fore-hue);
-    --accent-fore-sat: var(--pink-fore-sat);
-    --accent-fore-lit: var(--pink-fore-lit);
-    --accent-fore-alp: var(--pink-fore-alp);
+    --accent-back: var(--pink-back);
+    --accent-fore: var(--pink-fore);
 }
 
 .accent-warn {
-    --accent-back-hue: var(--warn-back-hue);
-    --accent-back-sat: var(--warn-back-sat);
-    --accent-back-lit: var(--warn-back-lit);
-    --accent-back-alp: var(--warn-back-alp);
-    --accent-fore-hue: var(--warn-fore-hue);
-    --accent-fore-sat: var(--warn-fore-sat);
-    --accent-fore-lit: var(--warn-fore-lit);
-    --accent-fore-alp: var(--warn-fore-alp);
+    --accent-back: var(--warn-back);
+    --accent-fore: var(--warn-fore);
 }
 
 .accent-error {
-    --accent-back-hue: var(--error-back-hue);
-    --accent-back-sat: var(--error-back-sat);
-    --accent-back-lit: var(--error-back-lit);
-    --accent-back-alp: var(--error-back-alp);
-    --accent-fore-hue: var(--error-fore-hue);
-    --accent-fore-sat: var(--error-fore-sat);
-    --accent-fore-lit: var(--error-fore-lit);
-    --accent-fore-alp: var(--error-fore-alp);
+    --accent-back: var(--error-back);
+    --accent-fore: var(--error-fore);
 }
 
 .accent-safe {
-    --accent-back-hue: var(--safe-back-hue);
-    --accent-back-sat: var(--safe-back-sat);
-    --accent-back-lit: var(--safe-back-lit);
-    --accent-back-alp: var(--safe-back-alp);
-    --accent-fore-hue: var(--safe-fore-hue);
-    --accent-fore-sat: var(--safe-fore-sat);
-    --accent-fore-lit: var(--safe-fore-lit);
-    --accent-fore-alp: var(--safe-fore-alp);
+    --accent-back: var(--safe-back);
+    --accent-fore: var(--safe-fore);
 }
 
 .accent-success {
-    --accent-back-hue: var(--success-back-hue);
-    --accent-back-sat: var(--success-back-sat);
-    --accent-back-lit: var(--success-back-lit);
-    --accent-back-alp: var(--success-back-alp);
-    --accent-fore-hue: var(--success-fore-hue);
-    --accent-fore-sat: var(--success-fore-sat);
-    --accent-fore-lit: var(--success-fore-lit);
-    --accent-fore-alp: var(--success-fore-alp);
+    --accent-back: var(--success-back);
+    --accent-fore: var(--success-fore);
 }
 
 /*
@@ -617,226 +232,144 @@ template,
 
 .accent,
 .accent-children>* {
-    --fore-hue: var(--accent-fore-hue);
-    --fore-sat: var(--accent-fore-sat);
-    --fore-lit: var(--accent-fore-lit);
-    --fore-alp: var(--accent-fore-alp);
-    --back-hue: var(--accent-back-hue);
-    --back-sat: var(--accent-back-sat);
-    --back-lit: var(--accent-back-lit);
-    --back-alp: var(--accent-back-alp);
-    color: hsl(var(--fore-hue), var(--fore-sat), var(--fore-lit), var(--fore-alp));
-    background: hsl(var(--back-hue), var(--back-sat), var(--back-lit), var(--back-alp));
+    --fore: var(--accent-fore);
+    --back: var(--accent-back);
+    color: var(--fore);
+    background: var(--back);
 }
 
 .red,
 .red-children>* {
-    --fore-hue: var(--red-fore-hue);
-    --fore-sat: var(--red-fore-sat);
-    --fore-lit: var(--red-fore-lit);
-    --fore-alp: var(--red-fore-alp);
-    --back-hue: var(--red-back-hue);
-    --back-sat: var(--red-back-sat);
-    --back-lit: var(--red-back-lit);
-    --back-alp: var(--red-back-alp);
-    color: hsl(var(--fore-hue), var(--fore-sat), var(--fore-lit), var(--fore-alp));
-    background: hsl(var(--back-hue), var(--back-sat), var(--back-lit), var(--back-alp));
+    --fore: var(--red-fore);
+    --back: var(--red-back);
+    color: var(--fore);
+    background: var(--back);
 }
 
 .orange,
 .orange-children>* {
-    --fore-hue: var(--orange-fore-hue);
-    --fore-sat: var(--orange-fore-sat);
-    --fore-lit: var(--orange-fore-lit);
-    --fore-alp: var(--orange-fore-alp);
-    --back-hue: var(--orange-back-hue);
-    --back-sat: var(--orange-back-sat);
-    --back-lit: var(--orange-back-lit);
-    --back-alp: var(--orange-back-alp);
-    color: hsl(var(--fore-hue), var(--fore-sat), var(--fore-lit), var(--fore-alp));
-    background: hsl(var(--back-hue), var(--back-sat), var(--back-lit), var(--back-alp));
+    --fore: var(--orange-fore);
+    --back: var(--orange-back);
+    color: var(--fore);
+    background: var(--back);
 }
 
 .yellow,
 .yellow-children>* {
-    --fore-hue: var(--yellow-fore-hue);
-    --fore-sat: var(--yellow-fore-sat);
-    --fore-lit: var(--yellow-fore-lit);
-    --fore-alp: var(--yellow-fore-alp);
-    --back-hue: var(--yellow-back-hue);
-    --back-sat: var(--yellow-back-sat);
-    --back-lit: var(--yellow-back-lit);
-    --back-alp: var(--yellow-back-alp);
-    color: hsl(var(--fore-hue), var(--fore-sat), var(--fore-lit), var(--fore-alp));
-    background: hsl(var(--back-hue), var(--back-sat), var(--back-lit), var(--back-alp));
+    --fore: var(--yellow-fore);
+    --back: var(--yellow-back);
+    color: var(--fore);
+    background: var(--back);
 }
 
 .green,
 .green-children>* {
-    --fore-hue: var(--green-fore-hue);
-    --fore-sat: var(--green-fore-sat);
-    --fore-lit: var(--green-fore-lit);
-    --fore-alp: var(--green-fore-alp);
-    --back-hue: var(--green-back-hue);
-    --back-sat: var(--green-back-sat);
-    --back-lit: var(--green-back-lit);
-    --back-alp: var(--green-back-alp);
-    color: hsl(var(--fore-hue), var(--fore-sat), var(--fore-lit), var(--fore-alp));
-    background: hsl(var(--back-hue), var(--back-sat), var(--back-lit), var(--back-alp));
+    --fore: var(--green-fore);
+    --back: var(--green-back);
+    color: var(--fore);
+    background: var(--back);
 }
 
 .blue,
 .blue-children>* {
-    --fore-hue: var(--blue-fore-hue);
-    --fore-sat: var(--blue-fore-sat);
-    --fore-lit: var(--blue-fore-lit);
-    --fore-alp: var(--blue-fore-alp);
-    --back-hue: var(--blue-back-hue);
-    --back-sat: var(--blue-back-sat);
-    --back-lit: var(--blue-back-lit);
-    --back-alp: var(--blue-back-alp);
-    color: hsl(var(--fore-hue), var(--fore-sat), var(--fore-lit), var(--fore-alp));
-    background: hsl(var(--back-hue), var(--back-sat), var(--back-lit), var(--back-alp));
+    --fore: var(--blue-fore);
+    --back: var(--blue-back);
+    color: var(--fore);
+    background: var(--back);
 }
 
 .purple,
 .purple-children>* {
-    --fore-hue: var(--purple-fore-hue);
-    --fore-sat: var(--purple-fore-sat);
-    --fore-lit: var(--purple-fore-lit);
-    --fore-alp: var(--purple-fore-alp);
-    --back-hue: var(--purple-back-hue);
-    --back-sat: var(--purple-back-sat);
-    --back-lit: var(--purple-back-lit);
-    --back-alp: var(--purple-back-alp);
-    color: hsl(var(--fore-hue), var(--fore-sat), var(--fore-lit), var(--fore-alp));
-    background: hsl(var(--back-hue), var(--back-sat), var(--back-lit), var(--back-alp));
+    --fore: var(--purple-fore);
+    --back: var(--purple-back);
+    color: var(--fore);
+    background: var(--back);
 }
 
 .pink,
 .pink-children>* {
-    --fore-hue: var(--pink-fore-hue);
-    --fore-sat: var(--pink-fore-sat);
-    --fore-lit: var(--pink-fore-lit);
-    --fore-alp: var(--pink-fore-alp);
-    --back-hue: var(--pink-back-hue);
-    --back-sat: var(--pink-back-sat);
-    --back-lit: var(--pink-back-lit);
-    --back-alp: var(--pink-back-alp);
-    color: hsl(var(--fore-hue), var(--fore-sat), var(--fore-lit), var(--fore-alp));
-    background: hsl(var(--back-hue), var(--back-sat), var(--back-lit), var(--back-alp));
+    --fore: var(--pink-fore);
+    --back: var(--pink-back);
+    color: var(--fore);
+    background: var(--back);
 }
 
 .error,
 .error-children>* {
-    --fore-hue: var(--error-fore-hue);
-    --fore-sat: var(--error-fore-sat);
-    --fore-lit: var(--error-fore-lit);
-    --fore-alp: var(--error-fore-alp);
-    --back-hue: var(--error-back-hue);
-    --back-sat: var(--error-back-sat);
-    --back-lit: var(--error-back-lit);
-    --back-alp: var(--error-back-alp);
-    color: hsl(var(--fore-hue), var(--fore-sat), var(--fore-lit), var(--fore-alp));
-    background: hsl(var(--back-hue), var(--back-sat), var(--back-lit), var(--back-alp));
+    --fore: var(--error-fore);
+    --back: var(--error-back);
+    color: var(--fore);
+    background: var(--back);
 }
 
 .warn,
 .warn-children>* {
-    --fore-hue: var(--warn-fore-hue);
-    --fore-sat: var(--warn-fore-sat);
-    --fore-lit: var(--warn-fore-lit);
-    --fore-alp: var(--warn-fore-alp);
-    --back-hue: var(--warn-back-hue);
-    --back-sat: var(--warn-back-sat);
-    --back-lit: var(--warn-back-lit);
-    --back-alp: var(--warn-back-alp);
-    color: hsl(var(--fore-hue), var(--fore-sat), var(--fore-lit), var(--fore-alp));
-    background: hsl(var(--back-hue), var(--back-sat), var(--back-lit), var(--back-alp));
+    --fore: var(--warn-fore);
+    --back: var(--warn-back);
+    color: var(--fore);
+    background: var(--back);
 }
 
 .safe,
 .safe-children>* {
-    --fore-hue: var(--safe-fore-hue);
-    --fore-sat: var(--safe-fore-sat);
-    --fore-lit: var(--safe-fore-lit);
-    --fore-alp: var(--safe-fore-alp);
-    --back-hue: var(--safe-back-hue);
-    --back-sat: var(--safe-back-sat);
-    --back-lit: var(--safe-back-lit);
-    --back-alp: var(--safe-back-alp);
-    color: hsl(var(--fore-hue), var(--fore-sat), var(--fore-lit), var(--fore-alp));
-    background: hsl(var(--back-hue), var(--back-sat), var(--back-lit), var(--back-alp));
+    --fore: var(--safe-fore);
+    --back: var(--safe-back);
+    color: var(--fore);
+    background: var(--back);
 }
 
 .success,
 .success-children>* {
-    --fore-hue: var(--success-fore-hue);
-    --fore-sat: var(--success-fore-sat);
-    --fore-lit: var(--success-fore-lit);
-    --fore-alp: var(--success-fore-alp);
-    --back-hue: var(--success-back-hue);
-    --back-sat: var(--success-back-sat);
-    --back-lit: var(--success-back-lit);
-    --back-alp: var(--success-back-alp);
-    color: hsl(var(--fore-hue), var(--fore-sat), var(--fore-lit), var(--fore-alp));
-    background: hsl(var(--back-hue), var(--back-sat), var(--back-lit), var(--back-alp));
+    --fore: var(--success-fore);
+    --back: var(--success-back);
+    color: var(--fore);
+    background: var(--back);
 }
 
 .accent-border {
-    border-color: hsl(var(--accent-back-hue), var(--accent-back-sat), var(--accent-back-lit), var(--accent-back-alp));
+    border-color: var(--accent-back);
 }
 
 .accent-color {
-    color: hsl(var(--accent-back-hue), var(--accent-back-sat), var(--accent-back-lit), var(--accent-back-alp));
+    color: var(--accent-back);
 }
 
 .accent-background {
-    background: hsl(var(--accent-back-hue), var(--accent-back-sat), var(--accent-back-lit), var(--accent-back-alp));
+    background: var(--accent-back);
 }
 
 ul,
 ol {
-    margin: var(--margin);
-    padding: var(--padding);
-
     display: inline-block;
 
-    /* display: flex;
-    flex-wrap: nowrap;
-    flex-direction: column; */
+    margin: var(--margin);
+    padding: var(--padding);
 }
 
 ul>li,
 ol>li {
     counter-increment: count;
 
+    display: block;
     margin: var(--margin);
     padding: var(--padding);
-
-    /* display: flex;
-    flex-wrap: wrap;
-    flex-direction: row;
-    align-items: center; */
 }
 
 ul>li::before,
 ol>li::before {
 
-    /* align-self: center;
-    align-items: center;
-    display: inline-flex;
-    justify-content: center; */
-
-    width: 1.25rem;
-    height: 1.25rem;
+    width: 1rem;
+    height: 1rem;
     margin: 0 0.5rem;
+    font-size: 0.9rem;
     border-radius: 50%;
+    text-align: center;
+    display: inline-block;
+    vertical-align: middle;
 
-    font-size: 0.8rem;
-    color: hsl(var(--mean-hue), var(--mean-sat), var(--mean-lit));
+    color: var(--mean);
 
-    background: hsl(var(--mean-hue), var(--mean-sat), var(--mean-lit), 10%);
+    background: color-mix(in srgb, var(--mean) 10%, transparent);
 }
 
 ul>li::before {
@@ -857,14 +390,14 @@ fieldset {
     border-style: solid;
     border-radius: var(--border-radius);
     border-width: var(--input-border-width);
-    border-color: hsl(var(--mean-hue), var(--mean-sat), var(--mean-lit), 10%);
+    border-color: color-mix(in srgb, var(--mean) 10%, transparent);
 }
 
 fieldset>:first-child {
     padding: 0;
 
     font-size: 1rem;
-    color: hsl(var(--mean-hue), var(--mean-sat), var(--mean-lit), var(--mean-alp));
+    color: var(--mean);
 }
 
 label {
@@ -881,27 +414,18 @@ label:has(input, select, textarea):hover,
 label:has(input, select, textarea):focus,
 label:has(input, select, textarea):focus-within,
 label:has(input, select, textarea):focus-visible {
-    --back-hue: var(--back-hue-1);
-    --back-sat: var(--back-sat-1);
-    --back-lit: var(--back-lit-1);
-    --back-alp: var(--back-alp-1);
+    --back: var(--back-1);
 
-    --mean-hue: var(--mean-hue-1);
-    --mean-sat: var(--mean-sat-1);
-    --mean-lit: var(--mean-lit-1);
-    --mean-alp: var(--mean-alp-1);
+    --mean: var(--mean-1);
 
-    --fore-hue: var(--fore-hue-1);
-    --fore-sat: var(--fore-sat-1);
-    --fore-lit: var(--fore-lit-1);
-    --fore-alp: var(--fore-alp-1);
+    --fore: var(--fore-1);
 
-    background: hsl(var(--back-hue), var(--back-sat), var(--back-lit), var(--back-alp));
+    background: var(--back);
 }
 
 label:has(input, select, textarea)>:not(input, select, textarea) {
     padding: 0.25rem;
-    color: hsl(var(--mean-hue), var(--mean-sat), var(--mean-lit), var(--mean-alp));
+    color: var(--mean);
 }
 
 
@@ -945,11 +469,11 @@ input:not([type=image],
     border-width: var(--input-border-width);
     border-radius: var(--input-border-radius);
 
-    color: hsl(var(--fore-hue), var(--fore-sat), var(--fore-lit), var(--fore-alp));
-    background: hsl(var(--back-hue), var(--back-sat), var(--back-lit), var(--back-alp));
+    color: var(--fore);
+    background: var(--back);
 
-    accent-color: hsl(var(--accent-back-hue), var(--accent-back-sat), var(--accent-back-lit), var(--accent-back-alp));
-    border-color: hsl(var(--accent-back-hue), var(--accent-back-sat), var(--accent-back-lit), var(--accent-fore-alp));
+    accent-color: var(--accent-back);
+    border-color: var(--accent-back);
 }
 
 select {
@@ -1049,13 +573,13 @@ input[type=range]::-webkit-slider-runnable-track {
     appearance: none;
     height: 0.5rem;
     border-radius: var(--border-radius);
-    background-color: hsl(var(--accent-back-hue), var(--accent-back-sat), var(--accent-back-lit), var(--accent-back-alp));
+    background-color: var(--accent-back);
 }
 
 input[type=range]::-moz-range-track {
     height: 0.5rem;
     border-radius: var(--border-radius);
-    background-color: hsl(var(--accent-back-hue), var(--accent-back-sat), var(--accent-back-lit), var(--accent-back-alp));
+    background-color: var(--accent-back);
 }
 
 input[type=range]::-webkit-slider-thumb {
@@ -1065,7 +589,7 @@ input[type=range]::-webkit-slider-thumb {
     cursor: pointer;
     border-radius: 50%;
     margin-top: -0.45rem;
-    background-color: hsl(var(--accent-fore-hue), var(--accent-fore-sat), var(--accent-fore-lit), var(--accent-fore-alp));
+    background-color: var(--accent-fore);
 }
 
 input[type=range]::-moz-range-thumb {
@@ -1075,7 +599,7 @@ input[type=range]::-moz-range-thumb {
     cursor: pointer;
     border-radius: 50%;
     margin-top: -0.45rem;
-    background-color: hsl(var(--accent-fore-hue), var(--accent-fore-sat), var(--accent-fore-lit), var(--accent-fore-alp));
+    background-color: var(--accent-fore);
 }
 
 input[type=range]::-ms-thumb {
@@ -1085,7 +609,7 @@ input[type=range]::-ms-thumb {
     cursor: pointer;
     border-radius: 50%;
     margin-top: -0.45rem;
-    background-color: hsl(var(--accent-fore-hue), var(--accent-fore-sat), var(--accent-fore-lit), var(--accent-fore-alp));
+    background-color: var(--accent-fore);
 }
 
 input[type=range]:active::-webkit-slider-thumb {
@@ -1132,22 +656,22 @@ input[type=checkbox] {
 
     border-style: solid;
     border-width: var(--input-border-width);
-    border-color: hsl(var(--accent-back-hue), var(--accent-back-sat), var(--accent-back-lit), var(--accent-back-alp));
+    border-color: var(--accent-back);
 }
 
 input[type=radio]:checked,
 input[type=checkbox]:checked {
-    background: hsl(var(--accent-fore-hue), var(--accent-fore-sat), var(--accent-fore-lit), var(--accent-fore-alp));
+    background: var(--accent-fore);
 }
 
 input[type=radio]:disabled,
 input[type=checkbox]:disabled {
-    border-color: hsl(var(--mean-hue), var(--mean-sat), var(--mean-lit), 1);
+    border-color: var(--mean);
 }
 
 input[type=radio]:disabled:checked,
 input[type=checkbox]:disabled:checked {
-    background: hsl(var(--mean-hue), var(--mean-sat), var(--mean-lit), 0.3);
+    background: color-mix(in srgb, var(--mean) 30%, transparent);
 }
 
 button {
@@ -1164,8 +688,8 @@ button {
     padding: var(--button-padding);
     transition: var(--transition);
 
-    color: hsl(var(--fore-hue), var(--fore-sat), var(--fore-lit), var(--fore-alp));
-    background: hsl(var(--back-hue), var(--back-sat), var(--back-lit), var(--back-alp));
+    color: var(--fore);
+    background: var(--back);
 
     border-color: transparent;
     border-width: var(--button-border-width);
@@ -1174,7 +698,7 @@ button {
 }
 
 button:not([disabled])>:first-child {
-    color: hsl(var(--accent-fore-hue), var(--accent-fore-sat), var(--accent-fore-lit), var(--accent-fore-alp));
+    color: var(--accent-fore);
 }
 
 
@@ -1182,8 +706,8 @@ button:disabled {
     cursor: not-allowed;
     border-style: var(--button-border-style-disabled);
     border-width: var(--button-border-width-disabled);
-    color: hsl(var(--mean-hue), var(--mean-sat), var(--mean-lit), var(--mean-alp));
-    border-color: hsl(var(--mean-hue), var(--mean-sat), var(--mean-lit), var(--mean-alp));
+    color: var(--mean);
+    border-color: var(--mean);
 }
 
 button:hover:not([disabled]),
@@ -1195,8 +719,8 @@ button:focus-visible:not([disabled]) {
 
     border-radius: var(--button-border-radius-active);
 
-    color: hsl(var(--accent-fore-hue), var(--accent-fore-sat), var(--accent-fore-lit), var(--accent-fore-alp));
-    background: hsl(var(--accent-back-hue), var(--accent-back-sat), var(--accent-back-lit), var(--accent-back-alp));
+    color: var(--accent-fore);
+    background: var(--accent-back);
 }
 
 dialog {
@@ -1222,7 +746,7 @@ details {
     border-width: var(--details-border-width);
     border-style: var(--details-border-style);
     border-radius: var(--details-border-radius);
-    border-color: hsl(var(--mean-hue), var(--mean-sat), var(--mean-lit), 10%);
+    border-color: color-mix(in srgb, var(--mean) 10%, transparent);
 }
 
 details>summary {
@@ -1243,12 +767,12 @@ details>summary:hover,
 details>summary:focus,
 details>summary:focus-within,
 details>summary:focus-visible {
-    color: hsl(var(--accent-fore-hue), var(--accent-fore-sat), var(--accent-fore-lit), var(--accent-fore-alp));
-    background: hsl(var(--accent-back-hue), var(--accent-back-sat), var(--accent-back-lit), var(--accent-back-alp));
+    color: var(--accent-fore);
+    background: var(--accent-back);
 }
 
 details>summary>:first-child {
-    color: hsl(var(--accent-hue), var(--accent-sat), var(--accent-lit));
+    color: var(--accent-fore);
 }
 
 details>summary::after {
@@ -1259,7 +783,7 @@ details>summary::after {
     float: right;
     display: inline;
 
-    background: hsl(var(--accent-back-hue), var(--accent-back-sat), var(--accent-back-lit), var(--accent-back-alp));
+    background: var(--accent-back);
 
 }
 
@@ -1272,20 +796,20 @@ details[open]>summary::after {
 }
 
 details>summary:hover::after {
-    background: hsl(var(--accent-fore-hue), var(--accent-fore-sat), var(--accent-fore-lit), var(--accent-fore-alp));
+    background: var(--accent-fore);
 }
 
 article {
-    --back-lit: var(--back-lit-1);
-    --mean-lit: var(--mean-lit-1);
-    --fore-lit: var(--fore-lit-1);
+    --back: var(--back-1);
+    --mean: var(--mean-1);
+    --fore: var(--fore-1);
 
     padding: 1rem;
     display: inline-block;
 
     border-radius: var(--border-radius);
-    color: hsl(var(--fore-hue), var(--fore-sat), var(--fore-lit), var(--fore-alp));
-    background: hsl(var(--back-hue), var(--back-sat), var(--back-lit), var(--back-alp));
+    color: var(--fore);
+    background: var(--back);
 }
 
 progress {
@@ -1310,25 +834,25 @@ progress {
     margin: var(--progress-margin);
     border-radius: var(--progress-border-radius);
 
-    color: hsl(var(--accent-back-hue), var(--accent-back-sat), var(--accent-back-lit), var(--accent-back-alp));
-    accent-color: hsl(var(--accent-fore-hue), var(--accent-fore-sat), var(--accent-fore-lit), var(--accent-fore-alp));
-    background-color: hsl(var(--accent-back-hue), var(--accent-back-sat), var(--accent-back-lit), var(--accent-back-alp));
+    color: var(--accent-back);
+    accent-color: var(--accent-fore);
+    background-color: var(--accent-back);
 }
 
 progress::-moz-progress-bar {
-    background-color: hsl(var(--accent-back-hue), var(--accent-back-sat), var(--accent-back-lit), var(--accent-back-alp));
+    background-color: var(--accent-back);
 }
 
 progress::-webkit-progress-bar {
-    background-color: hsl(var(--accent-back-hue), var(--accent-back-sat), var(--accent-back-lit), var(--accent-back-alp));
+    background-color: var(--accent-back);
 }
 
 progress::-moz-progress-value {
-    background-color: hsl(var(--accent-fore-hue), var(--accent-fore-sat), var(--accent-fore-lit), var(--accent-fore-alp));
+    background-color: var(--accent-fore);
 }
 
 progress::-webkit-progress-value {
-    background-color: hsl(var(--accent-fore-hue), var(--accent-fore-sat), var(--accent-fore-lit), var(--accent-fore-alp));
+    background-color: var(--accent-fore);
 }
 
 progress:not([value]):after {
@@ -1348,7 +872,7 @@ progress:not([value]):after {
     animation-timing-function: linear;
     animation-iteration-count: infinite;
 
-    background-color: hsl(var(--accent-fore-hue), var(--accent-fore-sat), var(--accent-fore-lit), var(--accent-fore-alp));
+    background-color: var(--accent-fore);
 }
 
 @keyframes progress {
@@ -1373,9 +897,9 @@ kbd {
 code,
 kbd,
 pre {
-    --back-lit: var(--back-lit-1);
-    --mean-lit: var(--mean-lit-1);
-    --fore-lit: var(--fore-lit-1);
+    --back: var(--back-1);
+    --mean: var(--mean-1);
+    --fore: var(--fore-1);
 
     font-size: 0.9rem;
     line-height: initial;
@@ -1385,8 +909,8 @@ pre {
     padding: var(--padding);
     border-radius: var(--border-radius);
 
-    color: hsl(var(--fore-hue), var(--fore-sat), var(--fore-lit), var(--fore-alp));
-    background: hsl(var(--back-hue), var(--back-sat), var(--back-lit), var(--back-alp));
+    color: var(--fore);
+    background: var(--back);
 }
 
 pre {
@@ -1402,7 +926,7 @@ hr {
     margin: 0.25rem;
 
     border-radius: var(--border-radius);
-    background: hsl(var(--mean-hue), var(--mean-sat), var(--mean-lit), 10%);
+    background: color-mix(in srgb, var(--mean) 10%, transparent);
 }
 
 img {
@@ -1422,41 +946,44 @@ figure {
 figcaption {
     margin: var(--margin);
     padding: var(--padding);
-    color: hsl(var(--mean-hue), var(--mean-sat), var(--mean-lit) var(--mean-alp));
+    color: var(--mean);
 }
 
 blockquote {
     border-right: none;
-    border-left: 0.25rem solid hsl(var(--mean-hue), var(--mean-sat), var(--mean-lit), calc(var(--mean-alp) / 5));
-    border-inline-start: 0.25rem solid hsl(var(--mean-hue), var(--mean-sat), var(--mean-lit), calc(var(--mean-alp) / 5));
+    border-left: 0.25rem solid color-mix(in srgb, var(--mean) 20%, transparent);
+    border-inline-start: 0.25rem solid color-mix(in srgb, var(--mean) 20%, transparent);
     border-inline-end: none;
 }
 
 cite {
-    color: hsl(var(--mean-hue), var(--mean-sat), var(--mean-lit), var(--mean-alp));
+    color: var(--mean);
 }
 
 del {
-    color: hsl(var(--red-hue), var(--red-sat), var(--red-lit), var(--red-alp));
+    color: var(--red-fore);
 }
 
-.italic,
 cite {
     font-size: inherit;
     font-style: italic;
 }
 
-.bold {
+strong {
     font-weight: bold;
 }
 
-.small {
+sub {
+    color: var(--mean);
+}
+
+small {
     font-size: 0.9em;
     font-weight: normal;
 }
 
-.strike {
-    font-size: inherit;
+s {
+    font-size: 1rem;
 }
 
 .lowercase {
@@ -1482,11 +1009,11 @@ cite {
     border-width: var(--border-width);
     border-style: var(--border-style);
     border-radius: var(--border-radius);
-    border-color: hsl(var(--mean-hue), var(--mean-sat), var(--mean-lit), var(--mean-alp));
+    border-color: var(--mean);
 }
 
 .border-bottom {
-    border-bottom: 2px solid hsl(var(--mean-hue), var(--mean-sat), var(--mean-lit), var(--mean-alp));
+    border-bottom: 2px solid var(--mean);
 }
 
 .row, .row-children>*{ display: flex; flex-direction: row; }

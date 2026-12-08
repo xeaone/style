@@ -20,25 +20,25 @@ progress {
     margin: var(--progress-margin);
     border-radius: var(--progress-border-radius);
 
-    color: hsl(var(--accent-back-hue), var(--accent-back-sat), var(--accent-back-lit), var(--accent-back-alp));
-    accent-color: hsl(var(--accent-fore-hue), var(--accent-fore-sat), var(--accent-fore-lit), var(--accent-fore-alp));
-    background-color: hsl(var(--accent-back-hue), var(--accent-back-sat), var(--accent-back-lit), var(--accent-back-alp));
+    color: var(--accent-back);
+    accent-color: var(--accent-fore);
+    background-color: var(--accent-back);
 }
 
 progress::-moz-progress-bar {
-    background-color: hsl(var(--accent-back-hue), var(--accent-back-sat), var(--accent-back-lit), var(--accent-back-alp));
+    background-color: var(--accent-back);
 }
 
 progress::-webkit-progress-bar {
-    background-color: hsl(var(--accent-back-hue), var(--accent-back-sat), var(--accent-back-lit), var(--accent-back-alp));
+    background-color: var(--accent-back);
 }
 
 progress::-moz-progress-value {
-    background-color: hsl(var(--accent-fore-hue), var(--accent-fore-sat), var(--accent-fore-lit), var(--accent-fore-alp));
+    background-color: var(--accent-fore);
 }
 
 progress::-webkit-progress-value {
-    background-color: hsl(var(--accent-fore-hue), var(--accent-fore-sat), var(--accent-fore-lit), var(--accent-fore-alp));
+    background-color: var(--accent-fore);
 }
 
 progress:not([value]):after {
@@ -58,7 +58,7 @@ progress:not([value]):after {
     animation-timing-function: linear;
     animation-iteration-count: infinite;
 
-    background-color: hsl(var(--accent-fore-hue), var(--accent-fore-sat), var(--accent-fore-lit), var(--accent-fore-alp));
+    background-color: var(--accent-fore);
 }
 
 @keyframes progress {

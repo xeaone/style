@@ -5,7 +5,7 @@ details {
     border-width: var(--details-border-width);
     border-style: var(--details-border-style);
     border-radius: var(--details-border-radius);
-    border-color: hsl(var(--mean-hue), var(--mean-sat), var(--mean-lit), 10%);
+    border-color: color-mix(in srgb, var(--mean) 10%, transparent);
 }
 
 details>summary {
@@ -26,12 +26,12 @@ details>summary:hover,
 details>summary:focus,
 details>summary:focus-within,
 details>summary:focus-visible {
-    color: hsl(var(--accent-fore-hue), var(--accent-fore-sat), var(--accent-fore-lit), var(--accent-fore-alp));
-    background: hsl(var(--accent-back-hue), var(--accent-back-sat), var(--accent-back-lit), var(--accent-back-alp));
+    color: var(--accent-fore);
+    background: var(--accent-back);
 }
 
 details>summary>:first-child {
-    color: hsl(var(--accent-hue), var(--accent-sat), var(--accent-lit));
+    color: var(--accent-fore);
 }
 
 details>summary::after {
@@ -42,7 +42,7 @@ details>summary::after {
     float: right;
     display: inline;
 
-    background: hsl(var(--accent-back-hue), var(--accent-back-sat), var(--accent-back-lit), var(--accent-back-alp));
+    background: var(--accent-back);
 
 }
 
@@ -55,5 +55,5 @@ details[open]>summary::after {
 }
 
 details>summary:hover::after {
-    background: hsl(var(--accent-fore-hue), var(--accent-fore-sat), var(--accent-fore-lit), var(--accent-fore-alp));
+    background: var(--accent-fore);
 }

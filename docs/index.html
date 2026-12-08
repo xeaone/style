@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="accent-purple">
 
     <head>
         <title>X-Style</title>
@@ -17,7 +17,7 @@
         <link rel="stylesheet" href="./x-style.css">
     </head>
 
-    <body class="accent-purple">
+    <body>
         <main style="max-width: 900px; margin: auto;">
 
             <section>
@@ -37,8 +37,8 @@
                 <h2>Theme</h2>
                 <hr />
                 <form oninput="
-                document.body.classList.remove(...[...event.target.options].map(o => o.value));
-                document.body.classList.add(event.target.selectedOptions[0].value);
+                document.documentElement.classList.remove(...[...event.target.options].map(o => o.value));
+                document.documentElement.classList.add(event.target.selectedOptions[0].value);
             ">
                     <label>
                         <span>Mode</span>
@@ -51,8 +51,8 @@
                     <label>
                         <span>Accent</span>
                         <select oninput="
-                        document.body.classList.remove(...[...this.options].map(o => o.value));
-                        document.body.classList.add(this.selectedOptions[0].value);
+                        document.documentElement.classList.remove(...[...this.options].map(o => o.value));
+                        document.documentElement.classList.add(this.selectedOptions[0].value);
                     ">
                             <option selected>default</option>
                             <option>accent-red</option>
@@ -214,14 +214,12 @@
                 <hr />
                 <button onclick="document.querySelector('dialog').showModal()">Open Dialog</button>
                 <dialog>
-                    <article class="card">
-                        <h3>Dialog Title</h3>
-                        <p>Dialog Message</p>
-                        <footer>
-                            <button onclick="document.querySelector('dialog').close()">Cancel</button>
-                            <button onclick="document.querySelector('dialog').close()">Confirm</button>
-                        </footer>
-                    </article>
+                    <h3>Dialog Title</h3>
+                    <p>Dialog Message</p>
+                    <div>
+                        <button onclick="document.querySelector('dialog').close()">Cancel</button>
+                        <button onclick="document.querySelector('dialog').close()">Confirm</button>
+                    </div>
                 </dialog>
             </section>
 

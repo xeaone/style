@@ -10,72 +10,60 @@
 
 :root {
 
-    /* layer */
-    --back-hue: var(--back-hue-0);
-    --back-sat: var(--back-sat-0);
-    --back-lit: var(--back-lit-0);
-    --back-alp: var(--back-alp-0);
 
-    --mean-hue: var(--mean-hue-0);
-    --mean-sat: var(--mean-sat-0);
-    --mean-lit: var(--mean-lit-0);
-    --mean-alp: var(--mean-alp-0);
+    --back-0: light-dark(hsl(0deg 0% 95%), hsl(0deg 0% 5%));
+    --mean-0: light-dark(hsl(0deg 0% 30%), hsl(0deg 0% 65%));
+    --fore-0: light-dark(hsl(0deg 0% 5%), hsl(0deg 0% 90%));
 
-    --fore-hue: var(--fore-hue-0);
-    --fore-sat: var(--fore-sat-0);
-    --fore-lit: var(--fore-lit-0);
-    --fore-alp: var(--fore-alp-0);
+    --back-1: light-dark(hsl(0deg 0% 90%), hsl(0deg 0% 10%));
+    --mean-1: light-dark(hsl(0deg 0% 25%), hsl(0deg 0% 65%));
+    --fore-1: light-dark(hsl(0deg 0% 10%), hsl(0deg 0% 90%));
 
-    --accent-back-hue: var(--back-hue-3);
-    --accent-back-sat: var(--back-sat-3);
-    --accent-back-lit: var(--back-lit-3);
-    --accent-back-alp: var(--back-alp-3);
+    --back-2: light-dark(hsl(0deg 0% 90%), hsl(0deg 0% 20%));
+    --mean-2: light-dark(hsl(0deg 0% 50%), hsl(0deg 0% 30%));
+    --fore-2: light-dark(hsl(0deg 0% 20%), hsl(0deg 0% 90%));
 
-    --accent-fore-hue: var(--fore-hue-3);
-    --accent-fore-sat: var(--fore-sat-3);
-    --accent-fore-lit: var(--fore-lit-3);
-    --accent-fore-alp: var(--fore-alp-3);
-    /* layer */
+    --back-3: light-dark(hsl(0deg 0% 85%), hsl(0deg 0% 30%));
+    --mean-3: light-dark(hsl(0deg 0% 50%), hsl(0deg 0% 20%));
+    --fore-3: light-dark(hsl(0deg 0% 15%), hsl(0deg 0% 95%));
 
-    --error-back-hue: var(--red-back-hue);
-    --error-back-sat: var(--red-back-sat);
-    --error-back-lit: var(--red-back-lit);
-    --error-back-alp: var(--red-back-alp);
+    --red-back: light-dark(hsl(0deg 50% 85%), hsl(0deg 60% 15%));
+    --red-fore: light-dark(hsl(0deg 50% 15%), hsl(0deg 60% 85%));
 
-    --error-fore-hue: var(--red-fore-hue);
-    --error-fore-sat: var(--red-fore-sat);
-    --error-fore-lit: var(--red-fore-lit);
-    --error-fore-alp: var(--red-fore-alp);
+    --orange-back: light-dark(hsl(30deg 50% 80%), hsl(30deg 60% 20%));
+    --orange-fore: light-dark(hsl(30deg 50% 20%), hsl(30deg 60% 80%));
 
-    --warn-back-hue: var(--yellow-back-hue);
-    --warn-back-sat: var(--yellow-back-sat);
-    --warn-back-lit: var(--yellow-back-lit);
-    --warn-back-alp: var(--yellow-back-alp);
+    --yellow-back: light-dark(hsl(50deg 50% 80%), hsl(50deg 60% 20%));
+    --yellow-fore: light-dark(hsl(50deg 50% 20%), hsl(50deg 60% 80%));
 
-    --warn-fore-hue: var(--yellow-fore-hue);
-    --warn-fore-sat: var(--yellow-fore-sat);
-    --warn-fore-lit: var(--yellow-fore-lit);
-    --warn-fore-alp: var(--yellow-fore-alp);
+    --green-back: light-dark(hsl(150deg 50% 80%), hsl(150deg 60% 20%));
+    --green-fore: light-dark(hsl(150deg 50% 20%), hsl(150deg 60% 80%));
 
-    --safe-back-hue: var(--blue-back-hue);
-    --safe-back-sat: var(--blue-back-sat);
-    --safe-back-lit: var(--blue-back-lit);
-    --safe-back-alp: var(--blue-back-alp);
+    --blue-back: light-dark(hsl(215deg 50% 80%), hsl(215deg 60% 20%));
+    --blue-fore: light-dark(hsl(215deg 50% 20%), hsl(215deg 60% 80%));
 
-    --safe-fore-hue: var(--blue-fore-hue);
-    --safe-fore-sat: var(--blue-fore-sat);
-    --safe-fore-lit: var(--blue-fore-lit);
-    --safe-fore-alp: var(--blue-fore-alp);
+    --purple-back: light-dark(hsl(270deg 50% 80%), hsl(270deg 60% 20%));
+    --purple-fore: light-dark(hsl(270deg 50% 20%), hsl(270deg 60% 80%));
 
-    --success-back-hue: var(--green-back-hue);
-    --success-back-sat: var(--green-back-sat);
-    --success-back-lit: var(--green-back-lit);
-    --success-back-alp: var(--green-back-alp);
+    --pink-back: light-dark(hsl(300deg 50% 80%), hsl(300deg 60% 20%));
+    --pink-fore: light-dark(hsl(300deg 50% 20%), hsl(300deg 60% 80%));
 
-    --success-fore-hue: var(--green-fore-hue);
-    --success-fore-sat: var(--green-fore-sat);
-    --success-fore-lit: var(--green-fore-lit);
-    --success-fore-alp: var(--green-fore-alp);
+    --backdrop-background: light-dark(hsl(0deg 0% 30% / 50%), hsl(0deg 0% 70% / 50%));
+
+    --back: var(--back-0);
+    --mean: var(--mean-0);
+    --fore: var(--fore-0);
+    --accent-back: var(--back-3);
+    --accent-fore: var(--fore-3);
+
+    --error-back: var(--red-back);
+    --error-fore: var(--red-fore);
+    --warn-back: var(--yellow-back);
+    --warn-fore: var(--yellow-fore);
+    --safe-back: var(--blue-back);
+    --safe-fore: var(--blue-fore);
+    --success-back: var(--green-back);
+    --success-fore: var(--green-fore);
 
     --transition:
         linear color 150ms,
@@ -143,8 +131,8 @@
     --progress-width: stretch;
     --progress-margin: 0.25rem;
     --progress-border-radius: var(--border-radius);
-    --progress-fore: hsl(var(--accent-fore-hue), var(--accent-fore-sat), var(--accent-fore-lit), var(--accent-fore-alp));
-    --progress-back: hsl(var(--accent-back-hue), var(--accent-back-sat), var(--accent-back-lit), var(--accent-back-alp));
+    --progress-fore: var(--accent-fore);
+    --progress-back: var(--accent-back);
     /* progress */
 
     --hr-height: 2px;
@@ -155,9 +143,9 @@
     font-size: var(--font-size);
     font-family: var(--font-family);
 
-    color: hsl(var(--fore-hue), var(--fore-sat), var(--fore-lit), var(--fore-alp));
-    background: hsl(var(--back-hue), var(--back-sat), var(--back-lit), var(--back-alp));
-    accent-color: hsl(var(--accent-hue), var(--accent-sat), var(--accent-lit), var(--accent-alp));
+    color: var(--fore);
+    background: var(--back);
+    accent-color: var(--accent-back);
 
     margin: 0;
     padding: 0;

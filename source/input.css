@@ -1,5 +1,3 @@
-
-
 select,
 textarea,
 input:not([type=image],
@@ -35,11 +33,11 @@ input:not([type=image],
     border-width: var(--input-border-width);
     border-radius: var(--input-border-radius);
 
-    color: hsl(var(--fore-hue), var(--fore-sat), var(--fore-lit), var(--fore-alp));
-    background: hsl(var(--back-hue), var(--back-sat), var(--back-lit), var(--back-alp));
+    color: var(--fore);
+    background: var(--back);
 
-    accent-color: hsl(var(--accent-back-hue), var(--accent-back-sat), var(--accent-back-lit), var(--accent-back-alp));
-    border-color: hsl(var(--accent-back-hue), var(--accent-back-sat), var(--accent-back-lit), var(--accent-fore-alp));
+    accent-color: var(--accent-back);
+    border-color: var(--accent-back);
 }
 
 select {

@@ -12,8 +12,8 @@ button {
     padding: var(--button-padding);
     transition: var(--transition);
 
-    color: hsl(var(--fore-hue), var(--fore-sat), var(--fore-lit), var(--fore-alp));
-    background: hsl(var(--back-hue), var(--back-sat), var(--back-lit), var(--back-alp));
+    color: var(--fore);
+    background: var(--back);
 
     border-color: transparent;
     border-width: var(--button-border-width);
@@ -22,7 +22,7 @@ button {
 }
 
 button:not([disabled])>:first-child {
-    color: hsl(var(--accent-fore-hue), var(--accent-fore-sat), var(--accent-fore-lit), var(--accent-fore-alp));
+    color: var(--accent-fore);
 }
 
 
@@ -30,8 +30,8 @@ button:disabled {
     cursor: not-allowed;
     border-style: var(--button-border-style-disabled);
     border-width: var(--button-border-width-disabled);
-    color: hsl(var(--mean-hue), var(--mean-sat), var(--mean-lit), var(--mean-alp));
-    border-color: hsl(var(--mean-hue), var(--mean-sat), var(--mean-lit), var(--mean-alp));
+    color: var(--mean);
+    border-color: var(--mean);
 }
 
 button:hover:not([disabled]),
@@ -43,6 +43,6 @@ button:focus-visible:not([disabled]) {
 
     border-radius: var(--button-border-radius-active);
 
-    color: hsl(var(--accent-fore-hue), var(--accent-fore-sat), var(--accent-fore-lit), var(--accent-fore-alp));
-    background: hsl(var(--accent-back-hue), var(--accent-back-sat), var(--accent-back-lit), var(--accent-back-alp));
+    color: var(--accent-fore);
+    background: var(--accent-back);
 }

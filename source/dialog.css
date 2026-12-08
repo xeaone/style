@@ -6,6 +6,7 @@ dialog {
 
     max-width: stretch;
     max-height: stretch;
+    background: var(--back);
 }
 
 dialog::backdrop {

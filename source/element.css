@@ -6,9 +6,9 @@ kbd {
 code,
 kbd,
 pre {
-    --back-lit: var(--back-lit-1);
-    --mean-lit: var(--mean-lit-1);
-    --fore-lit: var(--fore-lit-1);
+    --back: var(--back-1);
+    --mean: var(--mean-1);
+    --fore: var(--fore-1);
 
     font-size: 0.9rem;
     line-height: initial;
@@ -18,8 +18,8 @@ pre {
     padding: var(--padding);
     border-radius: var(--border-radius);
 
-    color: hsl(var(--fore-hue), var(--fore-sat), var(--fore-lit), var(--fore-alp));
-    background: hsl(var(--back-hue), var(--back-sat), var(--back-lit), var(--back-alp));
+    color: var(--fore);
+    background: var(--back);
 }
 
 pre {
@@ -35,7 +35,7 @@ hr {
     margin: 0.25rem;
 
     border-radius: var(--border-radius);
-    background: hsl(var(--mean-hue), var(--mean-sat), var(--mean-lit), 10%);
+    background: color-mix(in srgb, var(--mean) 10%, transparent);
 }
 
 img {
@@ -55,20 +55,20 @@ figure {
 figcaption {
     margin: var(--margin);
     padding: var(--padding);
-    color: hsl(var(--mean-hue), var(--mean-sat), var(--mean-lit) var(--mean-alp));
+    color: var(--mean);
 }
 
 blockquote {
     border-right: none;
-    border-left: 0.25rem solid hsl(var(--mean-hue), var(--mean-sat), var(--mean-lit), calc(var(--mean-alp) / 5));
-    border-inline-start: 0.25rem solid hsl(var(--mean-hue), var(--mean-sat), var(--mean-lit), calc(var(--mean-alp) / 5));
+    border-left: 0.25rem solid color-mix(in srgb, var(--mean) 20%, transparent);
+    border-inline-start: 0.25rem solid color-mix(in srgb, var(--mean) 20%, transparent);
     border-inline-end: none;
 }
 
 cite {
-    color: hsl(var(--mean-hue), var(--mean-sat), var(--mean-lit), var(--mean-alp));
+    color: var(--mean);
 }
 
 del {
-    color: hsl(var(--red-hue), var(--red-sat), var(--red-lit), var(--red-alp));
+    color: var(--red-fore);
 }

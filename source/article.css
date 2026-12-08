@@ -1,12 +1,12 @@
 article {
-    --back-lit: var(--back-lit-1);
-    --mean-lit: var(--mean-lit-1);
-    --fore-lit: var(--fore-lit-1);
+    --back: var(--back-1);
+    --mean: var(--mean-1);
+    --fore: var(--fore-1);
 
     padding: 1rem;
     display: inline-block;
 
     border-radius: var(--border-radius);
-    color: hsl(var(--fore-hue), var(--fore-sat), var(--fore-lit), var(--fore-alp));
-    background: hsl(var(--back-hue), var(--back-sat), var(--back-lit), var(--back-alp));
+    color: var(--fore);
+    background: var(--back);
 }

@@ -27,9 +27,9 @@ ol>li::before {
     display: inline-block;
     vertical-align: middle;
 
-    color: hsl(var(--mean-hue), var(--mean-sat), var(--mean-lit));
+    color: var(--mean);
 
-    background: hsl(var(--mean-hue), var(--mean-sat), var(--mean-lit), 10%);
+    background: color-mix(in srgb, var(--mean) 10%, transparent);
 }
 
 ul>li::before {
