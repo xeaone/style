@@ -1,20 +1,23 @@
-.italic,
 cite {
     font-size: inherit;
     font-style: italic;
 }
 
-.bold {
+strong {
     font-weight: bold;
 }
 
-.small {
+sub {
+    color: hsl(var(--mean-hue), var(--mean-sat), var(--mean-lit), var(--mean-alp));
+}
+
+small {
     font-size: 0.9em;
     font-weight: normal;
 }
 
-.strike {
-    font-size: inherit;
+s {
+    font-size: 1rem;
 }
 
 .lowercase {

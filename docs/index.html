@@ -247,8 +247,6 @@
                     }
 
                     .e-grid>.row>* {
-                        padding: 0.25rem;
-                        margin: 0.25rem;
                         min-width: 4rem;
                         min-height: 4rem;
                         border-radius: 4px;
@@ -263,13 +261,13 @@
                 </style>
                 <div class="e-grid">
                     <h3>Row</h3>
-                    <div class="row wrap">
-                        <div class="col left elastic accent">left</div>
-                        <div class="col right elastic accent">right</div>
-                        <div class="col bottom elastic accent">bottom</div>
-                        <div class="col top elastic accent">top</div>
-                        <div class="col center elastic accent">center</div>
-                        <div class="col middle center elastic accent">middle center</div>
+                    <div class="row wrap elastic-children accent-children padding-children margin-children">
+                        <div class="col left">left</div>
+                        <div class="col right">right</div>
+                        <div class="col bottom">bottom</div>
+                        <div class="col top">top</div>
+                        <div class="col center">center</div>
+                        <div class="col middle center">middle center</div>
                     </div>
                     <h3>Col</h3>
                     <div class="col wrap">

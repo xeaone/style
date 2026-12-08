@@ -1,42 +1,32 @@
 ul,
 ol {
-    margin: var(--margin);
-    padding: var(--padding);
-
     display: inline-block;
 
-    /* display: flex;
-    flex-wrap: nowrap;
-    flex-direction: column; */
+    margin: var(--margin);
+    padding: var(--padding);
 }
 
 ul>li,
 ol>li {
     counter-increment: count;
 
+    display: block;
     margin: var(--margin);
     padding: var(--padding);
-
-    /* display: flex;
-    flex-wrap: wrap;
-    flex-direction: row;
-    align-items: center; */
 }
 
 ul>li::before,
 ol>li::before {
 
-    /* align-self: center;
-    align-items: center;
-    display: inline-flex;
-    justify-content: center; */
-
-    width: 1.25rem;
-    height: 1.25rem;
+    width: 1rem;
+    height: 1rem;
     margin: 0 0.5rem;
+    font-size: 0.9rem;
     border-radius: 50%;
+    text-align: center;
+    display: inline-block;
+    vertical-align: middle;
 
-    font-size: 0.8rem;
     color: hsl(var(--mean-hue), var(--mean-sat), var(--mean-lit));
 
     background: hsl(var(--mean-hue), var(--mean-sat), var(--mean-lit), 10%);
