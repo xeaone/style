@@ -48,7 +48,6 @@
     --pink-back: light-dark(hsl(300deg 50% 80%), hsl(300deg 60% 20%));
     --pink-fore: light-dark(hsl(300deg 50% 20%), hsl(300deg 60% 80%));
 
-    --backdrop-background: light-dark(hsl(0deg 0% 30% / 50%), hsl(0deg 0% 70% / 50%));
 
     --back: var(--back-0);
     --mean: var(--mean-0);
@@ -58,12 +57,17 @@
 
     --error-back: var(--red-back);
     --error-fore: var(--red-fore);
+
     --warn-back: var(--yellow-back);
     --warn-fore: var(--yellow-fore);
+
     --safe-back: var(--blue-back);
     --safe-fore: var(--blue-fore);
+
     --success-back: var(--green-back);
     --success-fore: var(--green-fore);
+
+    --backdrop-background: light-dark(hsl(0deg 0% 30% / 50%), hsl(0deg 0% 70% / 50%));
 
     --transition:
         linear color 150ms,
@@ -84,8 +88,6 @@
 
     --margin: 0.25rem;
     --padding: 0.25rem;
-
-    --backdrop-filter: blur(10px);
 
     /* border */
     --border-width: 2px;
@@ -115,10 +117,10 @@
     /* button */
 
     /* dialog */
+    --dialog-backdrop-filter: blur(10px);
     --dialog-border-radius: var(--border-radius);
     --dialog-backdrop-transition: var(--transition);
-    --dialog-backdrop-filter: var(--backdrop-filter);
-    --dialog-backdrop-background: var(--backdrop-background);
+    --dialog-backdrop-background: color-mix(var(--fore), transparent 80%);
     /* dialog */
 
     /* details */

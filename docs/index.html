@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" class="accent-purple">
+<html lang="en" class="accent-blue">
 
     <head>
         <title>X-Style</title>
@@ -53,13 +53,13 @@
                         <select oninput="
                         document.documentElement.classList.remove(...[...this.options].map(o => o.value));
                         document.documentElement.classList.add(this.selectedOptions[0].value);
-                    ">
-                            <option selected>default</option>
+                        ">
+                            <option>accent-default</option>
                             <option>accent-red</option>
                             <option>accent-orange</option>
                             <option>accent-yellow</option>
                             <option>accent-green</option>
-                            <option>accent-blue</option>
+                            <option selected>accent-blue</option>
                             <option>accent-purple</option>
                             <option>accent-pink</option>
                             <option>accent-error</option>
@@ -325,7 +325,7 @@
             <section id="customize">
                 <h2>Customize</h2>
                 <hr>
-                <h3>Layer</h3>
+                <!-- <h3>Layer</h3>
                 <p>
                     <span>Layer elements such as </span>
                     <code>body</code>
@@ -334,290 +334,54 @@
                     <span>can be stacked by defining the following css variables.</span>
                 </p>
                 <pre>
-            article {
-                --back-lit: var(--back-lit-1);
-                --mean-lit: var(--mean-lit-1);
-                --fore-lit: var(--fore-lit-1);
-            }
-            </pre>
+                article {
+                    --back-lit: var(--back-lit-1);
+                    --mean-lit: var(--mean-lit-1);
+                    --fore-lit: var(--fore-lit-1);
+                }
+                </pre> -->
                 <h3>Theme</h3>
                 <p>To customize the theme you can overwrite these css variables for light and dark mode.</p>
                 <pre>
-            @media (prefers-color-scheme: light) {
                 :root {
-                    --back-hue-0: 0deg;
-                    --back-sat-0: 0%;
-                    --back-lit-0: 95%;
-                    --back-alp-0: 100%;
+                    --back-0: light-dark(hsl(0deg 0% 95%), hsl(0deg 0% 5%));
+                    --mean-0: light-dark(hsl(0deg 0% 30%), hsl(0deg 0% 65%));
+                    --fore-0: light-dark(hsl(0deg 0% 5%), hsl(0deg 0% 90%));
 
-                    --mean-hue-0: 0deg;
-                    --mean-sat-0: 0%;
-                    --mean-lit-0: 30%;
-                    --mean-alp-0: 100%;
+                    --back-1: light-dark(hsl(0deg 0% 90%), hsl(0deg 0% 10%));
+                    --mean-1: light-dark(hsl(0deg 0% 25%), hsl(0deg 0% 65%));
+                    --fore-1: light-dark(hsl(0deg 0% 10%), hsl(0deg 0% 90%));
 
-                    --fore-hue-0: 0deg;
-                    --fore-sat-0: 0%;
-                    --fore-lit-0: 5%;
-                    --fore-alp-0: 100%;
+                    --back-2: light-dark(hsl(0deg 0% 90%), hsl(0deg 0% 20%));
+                    --mean-2: light-dark(hsl(0deg 0% 50%), hsl(0deg 0% 30%));
+                    --fore-2: light-dark(hsl(0deg 0% 20%), hsl(0deg 0% 90%));
 
-                    --back-hue-1: 0deg;
-                    --back-sat-1: 0%;
-                    --back-lit-1: 90%;
-                    --back-alp-1: 100%;
+                    --back-3: light-dark(hsl(0deg 0% 85%), hsl(0deg 0% 30%));
+                    --mean-3: light-dark(hsl(0deg 0% 50%), hsl(0deg 0% 20%));
+                    --fore-3: light-dark(hsl(0deg 0% 15%), hsl(0deg 0% 95%));
 
-                    --mean-hue-1: 0deg;
-                    --mean-sat-1: 0%;
-                    --mean-lit-1: 50%;
-                    --mean-alp-1: 100%;
+                    --red-back: light-dark(hsl(0deg 50% 85%), hsl(0deg 60% 15%));
+                    --red-fore: light-dark(hsl(0deg 50% 15%), hsl(0deg 60% 85%));
 
-                    --fore-hue-1: 0deg;
-                    --fore-sat-1: 0%;
-                    --fore-lit-1: 10%;
-                    --fore-alp-1: 100%;
+                    --orange-back: light-dark(hsl(30deg 50% 80%), hsl(30deg 60% 20%));
+                    --orange-fore: light-dark(hsl(30deg 50% 20%), hsl(30deg 60% 80%));
 
-                    --back-hue-2: 0deg;
-                    --back-sat-2: 0%;
-                    --back-lit-2: 90%;
-                    --back-alp-2: 100%;
+                    --yellow-back: light-dark(hsl(50deg 50% 80%), hsl(50deg 60% 20%));
+                    --yellow-fore: light-dark(hsl(50deg 50% 20%), hsl(50deg 60% 80%));
 
-                    --mean-hue-2: 0deg;
-                    --mean-sat-2: 0%;
-                    --mean-lit-2: 50%;
-                    --mean-alp-2: 100%;
+                    --green-back: light-dark(hsl(150deg 50% 80%), hsl(150deg 60% 20%));
+                    --green-fore: light-dark(hsl(150deg 50% 20%), hsl(150deg 60% 80%));
 
-                    --fore-hue-2: 0deg;
-                    --fore-sat-2: 0%;
-                    --fore-lit-2: 20%;
-                    --fore-alp-2: 100%;
+                    --blue-back: light-dark(hsl(215deg 50% 80%), hsl(215deg 60% 20%));
+                    --blue-fore: light-dark(hsl(215deg 50% 20%), hsl(215deg 60% 80%));
 
-                    --back-hue-3: 0deg;
-                    --back-sat-3: 0%;
-                    --back-lit-3: 85%;
-                    --back-alp-3: 100%;
+                    --purple-back: light-dark(hsl(270deg 50% 80%), hsl(270deg 60% 20%));
+                    --purple-fore: light-dark(hsl(270deg 50% 20%), hsl(270deg 60% 80%));
 
-                    --mean-hue-3: 0deg;
-                    --mean-sat-3: 0%;
-                    --mean-lit-3: 50%;
-                    --mean-alp-3: 100%;
-
-                    --fore-hue-3: 0deg;
-                    --fore-sat-3: 0%;
-                    --fore-lit-3: 15%;
-                    --fore-alp-3: 100%;
-
-                    --red-back-hue: 0deg;
-                    --red-back-sat: 50%;
-                    --red-back-lit: 85%;
-                    --red-back-alp: 100%;
-
-                    --red-fore-hue: 0deg;
-                    --red-fore-sat: 50%;
-                    --red-fore-lit: 15%;
-                    --red-fore-alp: 100%;
-
-                    --orange-back-hue: 30deg;
-                    --orange-back-sat: 50%;
-                    --orange-back-lit: 80%;
-                    --orange-back-alp: 100%;
-
-                    --orange-fore-hue: 30deg;
-                    --orange-fore-sat: 50%;
-                    --orange-fore-lit: 20%;
-                    --orange-fore-alp: 100%;
-
-                    --yellow-back-hue: 50deg;
-                    --yellow-back-sat: 50%;
-                    --yellow-back-lit: 80%;
-                    --yellow-back-alp: 100%;
-
-                    --yellow-fore-hue: 50deg;
-                    --yellow-fore-sat: 50%;
-                    --yellow-fore-lit: 20%;
-                    --yellow-fore-alp: 100%;
-
-                    --green-back-hue: 150deg;
-                    --green-back-sat: 50%;
-                    --green-back-lit: 80%;
-                    --green-back-alp: 100%;
-
-                    --green-fore-hue: 150deg;
-                    --green-fore-sat: 50%;
-                    --green-fore-lit: 20%;
-                    --green-fore-alp: 100%;
-
-                    --blue-back-hue: 215deg;
-                    --blue-back-sat: 50%;
-                    --blue-back-lit: 80%;
-                    --blue-back-alp: 100%;
-
-                    --blue-fore-hue: 215deg;
-                    --blue-fore-sat: 50%;
-                    --blue-fore-lit: 20%;
-                    --blue-fore-alp: 100%;
-
-                    --purple-back-hue: 270deg;
-                    --purple-back-sat: 50%;
-                    --purple-back-lit: 80%;
-                    --purple-back-alp: 100%;
-
-                    --purple-fore-hue: 270deg;
-                    --purple-fore-sat: 50%;
-                    --purple-fore-lit: 20%;
-                    --purple-fore-alp: 100%;
-
-                    --pink-back-hue: 300deg;
-                    --pink-back-sat: 50%;
-                    --pink-back-lit: 80%;
-                    --pink-back-alp: 100%;
-
-                    --pink-fore-hue: 300deg;
-                    --pink-fore-sat: 50%;
-                    --pink-fore-lit: 20%;
-                    --pink-fore-alp: 100%;
-
-                    --backdrop-background: hsl(0deg, 0%, 30%, 50%);
-
-                    color-scheme: light;
+                    --pink-back: light-dark(hsl(300deg 50% 80%), hsl(300deg 60% 20%));
+                    --pink-fore: light-dark(hsl(300deg 50% 20%), hsl(300deg 60% 80%));
                 }
-            }
-            @media (prefers-color-scheme: dark) {
-                :root {
-                    --back-hue-0: 0deg;
-                    --back-sat-0: 0%;
-                    --back-lit-0: 5%;
-                    --back-alp-0: 100%;
-
-                    --mean-hue-0: 0deg;
-                    --mean-sat-0: 0%;
-                    --mean-lit-0: 65%;
-                    --mean-alp-0: 100%;
-
-                    --fore-hue-0: 0deg;
-                    --fore-sat-0: 0%;
-                    --fore-lit-0: 90%;
-                    --fore-alp-0: 100%;
-
-                    --back-hue-1: 0deg;
-                    --back-sat-1: 0%;
-                    --back-lit-1: 10%;
-                    --back-alp-1: 100%;
-
-                    --mean-hue-1: 0deg;
-                    --mean-sat-1: 0%;
-                    --mean-lit-1: 30%;
-                    --mean-alp-1: 100%;
-
-                    --fore-hue-1: 0deg;
-                    --fore-sat-1: 0%;
-                    --fore-lit-1: 90%;
-                    --fore-alp-1: 100%;
-
-                    --back-hue-2: 0deg;
-                    --back-sat-2: 0%;
-                    --back-lit-2: 20%;
-                    --back-alp-2: 100%;
-
-                    --mean-hue-2: 0deg;
-                    --mean-sat-2: 0%;
-                    --mean-lit-2: 30%;
-                    --mean-alp-2: 100%;
-
-                    --fore-hue-2: 0deg;
-                    --fore-sat-2: 0%;
-                    --fore-lit-2: 90%;
-                    --fore-alp-2: 100%;
-
-                    --back-hue-3: 0deg;
-                    --back-sat-3: 0%;
-                    --back-lit-3: 30%;
-                    --back-alp-3: 100%;
-
-                    --mean-hue-3: 0deg;
-                    --mean-sat-3: 0%;
-                    --mean-lit-3: 20%;
-                    --mean-alp-3: 100%;
-
-                    --fore-hue-3: 0deg;
-                    --fore-sat-3: 0%;
-                    --fore-lit-3: 95%;
-                    --fore-alp-3: 100%;
-
-                    --red-back-hue: 0deg;
-                    --red-back-sat: 60%;
-                    --red-back-lit: 15%;
-                    --red-back-alp: 100%;
-
-                    --red-fore-hue: 0deg;
-                    --red-fore-sat: 60%;
-                    --red-fore-lit: 85%;
-                    --red-fore-alp: 100%;
-
-                    --orange-back-hue: 30deg;
-                    --orange-back-sat: 60%;
-                    --orange-back-lit: 20%;
-                    --orange-back-alp: 100%;
-
-                    --orange-fore-hue: 30deg;
-                    --orange-fore-sat: 60%;
-                    --orange-fore-lit: 80%;
-                    --orange-fore-alp: 100%;
-
-                    --yellow-back-hue: 50deg;
-                    --yellow-back-sat: 60%;
-                    --yellow-back-lit: 20%;
-                    --yellow-back-alp: 100%;
-
-                    --yellow-fore-hue: 50deg;
-                    --yellow-fore-sat: 60%;
-                    --yellow-fore-lit: 80%;
-                    --yellow-fore-alp: 100%;
-
-                    --green-back-hue: 150deg;
-                    --green-back-sat: 60%;
-                    --green-back-lit: 20%;
-                    --green-back-alp: 100%;
-
-                    --green-fore-hue: 150deg;
-                    --green-fore-sat: 60%;
-                    --green-fore-lit: 80%;
-                    --green-fore-alp: 100%;
-
-                    --blue-back-hue: 215deg;
-                    --blue-back-sat: 60%;
-                    --blue-back-lit: 20%;
-                    --blue-back-alp: 100%;
-
-                    --blue-fore-hue: 215deg;
-                    --blue-fore-sat: 60%;
-                    --blue-fore-lit: 80%;
-                    --blue-fore-alp: 100%;
-
-                    --purple-back-hue: 270deg;
-                    --purple-back-sat: 60%;
-                    --purple-back-lit: 20%;
-                    --purple-back-alp: 100%;
-
-                    --purple-fore-hue: 270deg;
-                    --purple-fore-sat: 60%;
-                    --purple-fore-lit: 80%;
-                    --purple-fore-alp: 100%;
-
-                    --pink-back-hue: 300deg;
-                    --pink-back-sat: 60%;
-                    --pink-back-lit: 20%;
-                    --pink-back-alp: 100%;
-
-                    --pink-fore-hue: 300deg;
-                    --pink-fore-sat: 60%;
-                    --pink-fore-lit: 80%;
-                    --pink-fore-alp: 100%;
-
-                    --backdrop-background: hsl(0deg, 0%, 70%, 50%);
-
-                    color-scheme: dark;
-                }
-            }
-            </pre>
+                </pre>
             </section>
 
 

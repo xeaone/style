@@ -13,6 +13,11 @@
     accent
 */
 
+.accent-default {
+    --accent-back: var(--back-3);
+    --accent-fore: var(--fore-3);
+}
+
 .accent-red {
     --accent-back: var(--red-back);
     --accent-fore: var(--red-fore);
