@@ -1,7 +1,6 @@
 @media (prefers-color-scheme: dark) {
 
-    :root,
-    ::backdrop {
+    :root {
 
         /* layer 0 */
         --back-hue-0: 0deg;

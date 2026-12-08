@@ -1,4 +1,4 @@
-fieldset {
+.fieldset {
     display: flex;
     flex-wrap: wrap;
     flex-direction: row;
@@ -12,14 +12,14 @@ fieldset {
     border-color: hsl(var(--mean-hue), var(--mean-sat), var(--mean-lit), 10%);
 }
 
-fieldset>legend {
+.fieldset>:first-child {
     padding: 0;
 
     font-size: 1rem;
     color: hsl(var(--mean-hue), var(--mean-sat), var(--mean-lit), var(--mean-alp));
 }
 
-label {
+.label {
     margin: 0.25rem;
     padding: 0.25rem;
 
@@ -29,15 +29,15 @@ label {
     border-radius: var(--border-radius);
 }
 
-/* label:has(input, select, textarea) { */
+/* .label:has(.input, .select, .textarea) { */
 /* color: hsl(var(--fore-hue), var(--fore-sat), var(--fore-lit), var(--fore-alp)); */
 /* background: hsl(var(--back-hue), var(--back-sat), var(--back-lit), var(--back-alp)); */
 /* } */
 
-label:has(input, select, textarea):hover,
-label:has(input, select, textarea):focus,
-label:has(input, select, textarea):focus-within,
-label:has(input, select, textarea):focus-visible {
+.label:has(input, select, textarea):hover,
+.label:has(input, select, textarea):focus,
+.label:has(input, select, textarea):focus-within,
+.label:has(input, select, textarea):focus-visible {
     --back-hue: var(--back-hue-1);
     --back-sat: var(--back-sat-1);
     --back-lit: var(--back-lit-1);
@@ -56,25 +56,25 @@ label:has(input, select, textarea):focus-visible {
     background: hsl(var(--back-hue), var(--back-sat), var(--back-lit), var(--back-alp));
 }
 
-label:has(input, select, textarea)>:first-child {
+.label:has(input, select, textarea)>:first-child {
     padding: 0.25rem;
     color: hsl(var(--mean-hue), var(--mean-sat), var(--mean-lit), var(--mean-alp));
 }
 
 
-label:has(input[type=radio]:not([disabled], [readonly]), input[type=checkbox]:not([disabled], [readonly])) {
+.label:has(input[type=radio]:not([disabled], [readonly]), input[type=checkbox]:not([disabled], [readonly])) {
     cursor: pointer;
 }
 
-label:has(input[type=radio], input[type=checkbox]) {
+.label:has(input[type=radio], input[type=checkbox]) {
     align-items: center;
     justify-content: start;
     flex-direction: row-reverse;
 }
 
-select,
-textarea,
-input:not([type=image],
+.label>select,
+.label>textarea,
+.label>input:not([type=image],
     [type=radio],
     [type=reset],
     [type=submit],
@@ -114,48 +114,48 @@ input:not([type=image],
     border-color: hsl(var(--accent-back-hue), var(--accent-back-sat), var(--accent-back-lit), var(--accent-fore-alp));
 }
 
-select {
+.label>select {
     cursor: pointer;
 }
 
-select::-ms-expand {
+.label>select::-ms-expand {
     border: 0;
     font-size: 1rem;
 }
 
-textarea {
+.label>textarea {
     width: stretch;
     font-size: 1rem;
     max-height: 30rem;
 }
 
-input[type=color] {
+.label>input[type=color] {
     border: none;
     cursor: pointer;
 }
 
-input[type=color]::-webkit-color-swatch-wrapper {
+.label>input[type=color]::-webkit-color-swatch-wrapper {
     padding: 0;
     box-sizing: border-box;
 }
 
-input[type=color]::-moz-focus-inner {
+.label>input[type=color]::-moz-focus-inner {
     padding: 0;
 }
 
-input[type=color]::-webkit-color-swatch {
+.label>input[type=color]::-webkit-color-swatch {
     border: 0;
     border-radius: var(--border-radius);
 }
 
-input[type=color]::-moz-color-swatch {
+.label>input[type=color]::-moz-color-swatch {
     border: 0;
     border-radius: var(--border-radius);
 }
 
-select[readonly],
-textarea[readonly],
-input[readonly]:not([type=image],
+.label>select[readonly],
+.label>textarea[readonly],
+.label>input[readonly]:not([type=image],
     [type=reset],
     [type=hidden],
     [type=submit],
@@ -165,9 +165,9 @@ input[readonly]:not([type=image],
     pointer-events: none;
 }
 
-select:disabled,
-textarea:disabled,
-input:disabled:not([type=image],
+.label>select:disabled,
+.label>textarea:disabled,
+.label>input:disabled:not([type=image],
     [type=reset],
     [type=hidden],
     [type=submit],
@@ -178,9 +178,9 @@ input:disabled:not([type=image],
     border-style: dotted;
 }
 
-select[placeholder]:invalid:not(:placeholder-shown, :focus),
-textarea[placeholder]:invalid:not(:placeholder-shown, :focus),
-input[placeholder]:invalid:not(:placeholder-shown, :focus,
+.label>select[placeholder]:invalid:not(:placeholder-shown, :focus),
+.label>textarea[placeholder]:invalid:not(:placeholder-shown, :focus),
+.label>input[placeholder]:invalid:not(:placeholder-shown, :focus,
     [type=image],
     [type=radio],
     [type=reset],
@@ -193,11 +193,11 @@ input[placeholder]:invalid:not(:placeholder-shown, :focus,
 /*
     file
 */
-input[type=file] {
+.label>input[type=file] {
     cursor: pointer;
 }
 
-input[type=file]::file-selector-button {
+.label>input[type=file]::file-selector-button {
     display: none;
     cursor: pointer;
 }

@@ -1,11 +1,11 @@
-code,
-kbd {
+.code,
+.kbd {
     display: inline-block;
 }
 
-code,
-kbd,
-pre {
+.code,
+.kbd,
+.pre {
     --back-lit: var(--back-lit-1);
     --mean-lit: var(--mean-lit-1);
     --fore-lit: var(--fore-lit-1);
@@ -22,34 +22,10 @@ pre {
     background: hsl(var(--back-hue), var(--back-sat), var(--back-lit), var(--back-alp));
 }
 
-pre {
-    /* display: flex; */
+.pre {
     overflow: auto;
 }
-
-form,
-section,
-article,
-blockquote,
-form>header,
-form>footer,
-section>header,
-section>footer,
-article>header,
-article>footer {
-    display: flex;
-    flex-wrap: wrap;
-    flex-direction: row;
-
-    margin: var(--margin);
-    padding: var(--padding);
-}
-
-section {
-    padding: 1rem;
-}
-
-hr {
+.hr {
     width: stretch;
     height: var(--hr-height);
 
@@ -61,7 +37,7 @@ hr {
     background: hsl(var(--mean-hue), var(--mean-sat), var(--mean-lit), 10%);
 }
 
-img {
+.img {
     display: flex;
     height: auto;
     border-style: none;
@@ -69,7 +45,7 @@ img {
     padding: var(--padding);
 }
 
-figure {
+.figure {
     display: flex;
     flex-wrap: wrap;
     flex-direction: column;
@@ -77,23 +53,23 @@ figure {
     padding: var(--padding);
 }
 
-figcaption {
+.figcaption {
     margin: var(--margin);
     padding: var(--padding);
     color: hsl(var(--mean-hue), var(--mean-sat), var(--mean-lit) var(--mean-alp));
 }
 
-blockquote {
+.blockquote {
     border-right: none;
     border-left: 0.25rem solid hsl(var(--mean-hue), var(--mean-sat), var(--mean-lit), calc(var(--mean-alp) / 5));
     border-inline-start: 0.25rem solid hsl(var(--mean-hue), var(--mean-sat), var(--mean-lit), calc(var(--mean-alp) / 5));
     border-inline-end: none;
 }
 
-blockquote cite {
+.cite {
     color: hsl(var(--mean-hue), var(--mean-sat), var(--mean-lit), var(--mean-alp));
 }
 
-del {
+.del {
     color: hsl(var(--red-hue), var(--red-sat), var(--red-lit), var(--red-alp));
 }

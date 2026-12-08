@@ -1,5 +1,5 @@
-ul,
-ol {
+.ul,
+.ol {
     margin: var(--margin);
     padding: var(--padding);
 
@@ -8,8 +8,8 @@ ol {
     flex-direction: column;
 }
 
-ul>li,
-ol>li {
+.ul>.li,
+.ol>.li {
     counter-increment: count;
 
     margin: var(--margin);
@@ -21,8 +21,8 @@ ol>li {
     align-items: center;
 }
 
-ul>li::before,
-ol>li::before {
+.ul>.li::before,
+.ol>.li::before {
 
     align-self: center;
     align-items: center;
@@ -40,10 +40,10 @@ ol>li::before {
     background: hsl(var(--mean-hue), var(--mean-sat), var(--mean-lit), 10%);
 }
 
-ul>li::before {
+.ul>.li::before {
     content: '';
 }
 
-ol>li::before {
+.ol>.li::before {
     content: counter(count);
 }

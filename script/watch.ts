@@ -14,22 +14,14 @@ const contentTypes = {
     '.html': 'text/html; charset=utf-8',
 };
 
-const build = async () => {
-    console.log('build started');
+await layout();
+const mainFile = await readFile('source/main.css', 'utf8');
+const bundle = await postcss()
+    .use(postcssImport({ path: ['./source'] }))
+    .process(`${mainFile}`, { from: 'source/main.css', to: 'docs/x-style.css' });
 
-    await layout();
-
-    const mainFile = await readFile('source/main.css', 'utf8');
-
-    const bundle = await postcss()
-        .use(postcssImport({ path: ['./source'] }))
-        .process(`${mainFile}`, { from: 'source/main.css', to: 'docs/x-style.css' });
-
-    await writeFile('docs/x-style.css', bundle.content);
-    console.log('build done');
-};
-
-await build();
+await writeFile('docs/x-style.css', bundle.content);
+console.log('initial built');
 
 createServer(async (request, response) => {
     try {
@@ -55,18 +47,26 @@ createServer(async (request, response) => {
     }
 }).listen(port, () => console.log(`docs available at http://localhost:${port}`));
 
-let buildTimer;
-
+let layoutTimer;
 watch('script/layout.ts', () => {
-    clearTimeout(buildTimer);
-    buildTimer = setTimeout(() => {
-        build().catch((error) => console.error(error));
+    clearTimeout(layoutTimer);
+    layoutTimer = setTimeout(async () => {
+        await layout();
+        console.log('layout built');
     }, 100);
 });
 
-watch('source', { recursive: true }, () => {
-    clearTimeout(buildTimer);
-    buildTimer = setTimeout(() => {
-        build().catch((error) => console.error(error));
+let sourceTimer;
+watch('source', { recursive: true }, async (...args) => {
+    clearTimeout(sourceTimer);
+    sourceTimer = setTimeout(async () => {
+        const mainFile = await readFile('source/main.css', 'utf8');
+
+        const bundle = await postcss()
+            .use(postcssImport({ path: ['./source'] }))
+            .process(`${mainFile}`, { from: 'source/main.css', to: 'docs/x-style.css' });
+
+        await writeFile('docs/x-style.css', bundle.content);
+        console.log('source built');
     }, 100);
 });

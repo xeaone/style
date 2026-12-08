@@ -1,25 +1,14 @@
-dialog {
+.dialog {
     border: none;
-    margin: auto;
     overflow: auto;
 
     padding: 1rem;
 
     max-width: stretch;
     max-height: stretch;
-
-    flex-wrap: wrap;
-    flex-direction: row;
-
-    background: transparent;
 }
 
-dialog::backdrop {
-    top: 0;
-    left: 0;
-    width: stretch;
-    height: stretch;
-    position: fixed;
+.dialog::backdrop {
     background: var(--dialog-backdrop-background);
     transition: var(--dialog-backdrop-transition);
     backdrop-filter: var(--dialog-backdrop-filter);

@@ -1,43 +1,42 @@
-.padding,
-.padding-children>* {
-    padding: var(--padding);
+.italic,
+.cite {
+    font-size: inherit;
+    font-style: italic;
 }
 
-.margin,
-.margin-children>* {
-    margin: var(--margin);
-}
-
-.bold,
-.bold-children>* {
+.bold {
     font-weight: bold;
 }
 
-.lowercase,
-.lowercase-children>* {
+.small {
+    font-size: 0.9em;
+    font-weight: normal;
+}
+
+.strike {
+    font-size: inherit;
+}
+
+.lowercase {
     text-transform: lowercase;
 }
 
-.uppercase,
-.uppercase-children>* {
+.uppercase {
     text-transform: uppercase;
 }
 
-.capitalize,
-.capitalize-children>* {
+.capitalize {
     text-transform: capitalize;
 }
 
-.ellipsis,
-.ellipsis-children>* {
+.ellipsis {
     overflow: hidden;
     max-width: stretch;
     white-space: nowrap;
     text-overflow: ellipsis;
 }
 
-.border,
-.border-children>* {
+.border {
     border-width: var(--border-width);
     border-style: var(--border-style);
     border-radius: var(--border-radius);
@@ -46,12 +45,4 @@
 
 .border-bottom {
     border-bottom: 2px solid hsl(var(--mean-hue), var(--mean-sat), var(--mean-lit), var(--mean-alp));
-}
-
-.center:not(.row, .col) {
-    display: flex;
-    flex-direction: row;
-    flex-wrap: wrap;
-    align-items: center;
-    justify-content: center;
 }

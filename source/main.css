@@ -2,7 +2,6 @@
 @import './dark.css';
 @import './root.css';
 @import './color.css';
-@import './body.css';
 @import './list.css';
 @import './input.css';
 @import './range.css';
@@ -12,13 +11,12 @@
 @import './details.css';
 @import './article.css';
 @import './progress.css';
-@import './typography.css';
 @import './element.css';
 @import './utility.css';
 @import './layout.css';
 
-@media screen and (max-width: 65em) {
+/* @media screen and (max-width: 65em) {
     body>main {
         padding: 1vh 2vw;
     }
-}
+} */

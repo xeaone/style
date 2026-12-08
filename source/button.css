@@ -1,7 +1,4 @@
-a,
-button,
-input[type=button],
-input[type=submit] {
+.button {
     border: none;
     outline: none;
     appearance: none;
@@ -14,6 +11,8 @@ input[type=submit] {
     flex-wrap: wrap;
     align-items: center;
     justify-content: center;
+
+    font-size: 1rem;
 
     transition: var(--transition);
 
@@ -29,52 +28,23 @@ input[type=submit] {
     border-radius: var(--button-border-radius);
 }
 
-a {
+.button:not([disabled])>:first-child {
     color: hsl(var(--accent-fore-hue), var(--accent-fore-sat), var(--accent-fore-lit), var(--accent-fore-alp));
 }
 
-button:not([disabled])>:first-child,
-input[type=submit]:not([disabled])>:first-child,
-input[type=button]:not([disabled])>:first-child {
-    color: hsl(var(--accent-fore-hue), var(--accent-fore-sat), var(--accent-fore-lit), var(--accent-fore-alp));
-}
 
-p>a,
-figcaption>a {
-    margin: 0.1rem;
-    padding: 0.25rem;
-}
-
-a:disabled,
-button:disabled,
-input:disabled[type=button],
-input:disabled[type=submit] {
+.button:disabled {
     border-style: var(--button-border-style-disabled);
     border-width: var(--button-border-width-disabled);
     color: hsl(var(--mean-hue), var(--mean-sat), var(--mean-lit), var(--mean-alp));
     border-color: hsl(var(--mean-hue), var(--mean-sat), var(--mean-lit), var(--mean-alp));
 }
 
-a:hover:not(:disabled),
-a:active:not(:disabled),
-a:focus:not(:disabled),
-a:focus-within:not(:disabled),
-a:focus-visible:not(:disabled),
-button:hover:not([disabled]),
-button:active:not([disabled]),
-button:focus:not([disabled]),
-button:focus-within:not([disabled]),
-button:focus-visible:not([disabled]),
-input[type=button]:hover:not([disabled]),
-input[type=button]:active:not([disabled]),
-input[type=button]:focus:not([disabled]),
-input[type=button]:focus-within:not([disabled]),
-input[type=button]:focus-visible:not([disabled]),
-input[type=submit]:hover:not([disabled]),
-input[type=submit]:active:not([disabled]),
-input[type=submit]:focus:not([disabled]),
-input[type=submit]:focus-within:not([disabled]),
-input[type=submit]:focus-visible:not([disabled]) {
+.button:hover:not([disabled]),
+.button:active:not([disabled]),
+.button:focus:not([disabled]),
+.button:focus-within:not([disabled]),
+.button:focus-visible:not([disabled]) {
     cursor: pointer;
 
     border-radius: var(--button-border-radius-active);

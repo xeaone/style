@@ -1,4 +1,4 @@
-article {
+.article {
     --back-lit: var(--back-lit-1);
     --mean-lit: var(--mean-lit-1);
     --fore-lit: var(--fore-lit-1);
