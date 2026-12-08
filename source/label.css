@@ -1,0 +1,41 @@
+label {
+    margin: 0.25rem;
+    padding: 0.25rem;
+
+    vertical-align: top;
+    display: inline-block;
+
+    border-radius: var(--border-radius);
+}
+
+label:has(input, select, textarea):hover,
+label:has(input, select, textarea):focus,
+label:has(input, select, textarea):focus-within,
+label:has(input, select, textarea):focus-visible {
+    --back-hue: var(--back-hue-1);
+    --back-sat: var(--back-sat-1);
+    --back-lit: var(--back-lit-1);
+    --back-alp: var(--back-alp-1);
+
+    --mean-hue: var(--mean-hue-1);
+    --mean-sat: var(--mean-sat-1);
+    --mean-lit: var(--mean-lit-1);
+    --mean-alp: var(--mean-alp-1);
+
+    --fore-hue: var(--fore-hue-1);
+    --fore-sat: var(--fore-sat-1);
+    --fore-lit: var(--fore-lit-1);
+    --fore-alp: var(--fore-alp-1);
+
+    background: hsl(var(--back-hue), var(--back-sat), var(--back-lit), var(--back-alp));
+}
+
+label:has(input, select, textarea)>:not(input, select, textarea) {
+    padding: 0.25rem;
+    color: hsl(var(--mean-hue), var(--mean-sat), var(--mean-lit), var(--mean-alp));
+}
+
+
+label:has(input:not([disabled], [readonly]), select:not([disabled], [readonly]), textarea:not([disabled], [readonly])) {
+    cursor: pointer;
+}

@@ -52,9 +52,9 @@ export default async () => {
 
     const sizes = [
         { key: '', open: '', close: '', result: '' },
-        { key: '-s', open: '@media only screen and (min-width: 30em) {\n', close: '}\n', result: '' },
-        { key: '-m', open: '@media only screen and (min-width: 50em) {\n', close: '}\n', result: '' },
-        { key: '-l', open: '@media only screen and (min-width: 65em) {\n', close: '}\n', result: '' },
+        // { key: '-s', open: '@media only screen and (min-width: 30em) {\n', close: '}\n', result: '' },
+        // { key: '-m', open: '@media only screen and (min-width: 50em) {\n', close: '}\n', result: '' },
+        // { key: '-l', open: '@media only screen and (min-width: 65em) {\n', close: '}\n', result: '' },
     ];
 
     for (const size of sizes) {
@@ -80,11 +80,9 @@ export default async () => {
         size.result += `.elastic${size.key}{ flex: 1 1 auto; }\n`;
 
         size.result += `.grow${size.key}{ flex-grow: 1; }\n`;
-
         size.result += `.grow-none${size.key}{ flex-grow: 0; }\n`;
 
         size.result += `.shrink${size.key}{ flex-shrink: 1; }\n`;
-
         size.result += `.shrink-none${size.key}{ flex-shrink: 0; }\n`;
 
         size.result += `.wrap${size.key}{ flex-wrap: wrap; }\n`;
@@ -198,6 +196,12 @@ export default async () => {
 
         size.result += `.padding-auto${size.key}`;
         size.result += `{ padding: auto; }\n`;
+
+        size.result += `.margin${size.key}`;
+        size.result += `{ margin: 0.25rem; }\n`;
+
+        size.result += `.padding${size.key}`;
+        size.result += `{ padding: 0.25rem; }\n`;
 
         for (let i = 0; i < units.length; i++) {
             const unit = units[i];

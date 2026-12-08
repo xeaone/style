@@ -1,4 +1,4 @@
-.dialog {
+dialog {
     border: none;
     overflow: auto;
 
@@ -8,7 +8,7 @@
     max-height: stretch;
 }
 
-.dialog::backdrop {
+dialog::backdrop {
     background: var(--dialog-backdrop-background);
     transition: var(--dialog-backdrop-transition);
     backdrop-filter: var(--dialog-backdrop-filter);

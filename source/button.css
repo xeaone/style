@@ -1,4 +1,4 @@
-.button {
+button {
     border: none;
     outline: none;
     appearance: none;
@@ -6,18 +6,11 @@
     text-decoration: none;
 
     cursor: pointer;
-
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    justify-content: center;
-
     font-size: 1rem;
-
-    transition: var(--transition);
 
     margin: var(--button-margin);
     padding: var(--button-padding);
+    transition: var(--transition);
 
     color: hsl(var(--fore-hue), var(--fore-sat), var(--fore-lit), var(--fore-alp));
     background: hsl(var(--back-hue), var(--back-sat), var(--back-lit), var(--back-alp));
@@ -28,23 +21,24 @@
     border-radius: var(--button-border-radius);
 }
 
-.button:not([disabled])>:first-child {
+button:not([disabled])>:first-child {
     color: hsl(var(--accent-fore-hue), var(--accent-fore-sat), var(--accent-fore-lit), var(--accent-fore-alp));
 }
 
 
-.button:disabled {
+button:disabled {
+    cursor: not-allowed;
     border-style: var(--button-border-style-disabled);
     border-width: var(--button-border-width-disabled);
     color: hsl(var(--mean-hue), var(--mean-sat), var(--mean-lit), var(--mean-alp));
     border-color: hsl(var(--mean-hue), var(--mean-sat), var(--mean-lit), var(--mean-alp));
 }
 
-.button:hover:not([disabled]),
-.button:active:not([disabled]),
-.button:focus:not([disabled]),
-.button:focus-within:not([disabled]),
-.button:focus-visible:not([disabled]) {
+button:hover:not([disabled]),
+button:active:not([disabled]),
+button:focus:not([disabled]),
+button:focus-within:not([disabled]),
+button:focus-visible:not([disabled]) {
     cursor: pointer;
 
     border-radius: var(--button-border-radius-active);

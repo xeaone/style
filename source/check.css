@@ -1,20 +1,22 @@
-.label>input[type=radio] {
+input[type=radio] {
     border-radius: 50%;
     width: var(--radio-size);
     height: var(--radio-size);
     block-size: var(--radio-size);
 }
 
-.label>input[type=checkbox] {
+input[type=checkbox] {
     border-radius: 4px;
     width: var(--checkbox-size);
     height: var(--checkbox-size);
     block-size: var(--checkbox-size);
 }
 
-.label:has(input[type=radio], input[type=checkbox]) {
+input[type=radio],
+input[type=checkbox] {
     outline: none;
     appearance: none;
+
     display: inline-block;
     vertical-align: middle;
     box-sizing: border-box;
@@ -31,14 +33,17 @@
     border-color: hsl(var(--accent-back-hue), var(--accent-back-sat), var(--accent-back-lit), var(--accent-back-alp));
 }
 
-.label:has(input[type=radio], input[type=checkbox]):checked {
+input[type=radio]:checked,
+input[type=checkbox]:checked {
     background: hsl(var(--accent-fore-hue), var(--accent-fore-sat), var(--accent-fore-lit), var(--accent-fore-alp));
 }
 
-.label:has(input[type=radio], input[type=checkbox]):disabled {
+input[type=radio]:disabled,
+input[type=checkbox]:disabled {
     border-color: hsl(var(--mean-hue), var(--mean-sat), var(--mean-lit), 1);
 }
 
-.label:has(input[type=radio], input[type=checkbox]):disabled:checked {
+input[type=radio]:disabled:checked,
+input[type=checkbox]:disabled:checked {
     background: hsl(var(--mean-hue), var(--mean-sat), var(--mean-lit), 0.3);
 }

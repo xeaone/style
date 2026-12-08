@@ -3,6 +3,8 @@
 @import './root.css';
 @import './color.css';
 @import './list.css';
+@import './fieldset.css';
+@import './label.css';
 @import './input.css';
 @import './range.css';
 @import './check.css';

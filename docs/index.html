@@ -18,7 +18,7 @@
     </head>
 
     <body class="accent-purple">
-        <main style="max-width: 900px;">
+        <main style="max-width: 900px; margin: auto;">
 
             <section>
                 <h1>
@@ -40,7 +40,7 @@
                 document.body.classList.remove(...[...event.target.options].map(o => o.value));
                 document.body.classList.add(event.target.selectedOptions[0].value);
             ">
-                    <label class="label">
+                    <label>
                         <span>Mode</span>
                         <select>
                             <option selected>default</option>
@@ -48,7 +48,7 @@
                             <option>dark</option>
                         </select>
                     </label>
-                    <label class="label">
+                    <label>
                         <span>Accent</span>
                         <select oninput="
                         document.body.classList.remove(...[...this.options].map(o => o.value));
@@ -93,35 +93,35 @@
                 <h2>Form</h2>
                 <hr />
                 <form>
-                    <label class="label">
+                    <label>
                         <span>Date</span>
                         <input type="date" />
                     </label>
-                    <label class="label">
+                    <label>
                         <span>Time</span>
                         <input type="time" />
                     </label>
-                    <label class="label">
+                    <label>
                         <span>Search</span>
                         <input type="search" />
-                    </label class="label">
-                    <label class="label">
+                    </label>
+                    <label>
                         <span>Name</span>
                         <input type="text" />
                     </label>
-                    <label class="label">
+                    <label>
                         <span>Email</span>
                         <input type="email" />
                     </label>
-                    <label class="label">
+                    <label>
                         <span>Range</span>
                         <input type="range" min="0" max="100" value="50" />
                     </label>
-                    <label class="label">
+                    <label>
                         <span>Color</span>
                         <input type="color" value="#0eaaaa" />
                     </label>
-                    <label class="label">
+                    <label>
                         <span>Fruit</span>
                         <select required>
                             <option value="" selected disabled>None</option>
@@ -132,32 +132,32 @@
                             <option>Mango</option>
                         </select>
                     </label>
-                    <label class="label">
+                    <label>
                         <span>File</span>
                         <input type="file" />
                     </label>
-                    <fieldset class="fieldset">
+                    <fieldset>
                         <legend>Checks</legend>
-                        <label class="label">
+                        <label>
                             <span>One</span>
                             <input type="checkbox" checked />
                         </label>
-                        <label class="label">
+                        <label>
                             <span>Two</span>
                             <input type="checkbox" />
                         </label>
                     </fieldset>
-                    <fieldset class="fieldset">
+                    <fieldset>
                         <legend>Radios</legend>
-                        <label class="label">
+                        <label>
                             <span>Small</span>
                             <input type="radio" name="size" value="small" checked />
                         </label>
-                        <label class="label">
+                        <label>
                             <span>Medium</span>
                             <input type="radio" name="size" value="medium" />
                         </label>
-                        <label class="label">
+                        <label>
                             <span>Large</span>
                             <input type="radio" name="size" value="large" disabled />
                         </label>
@@ -178,8 +178,8 @@
             <section id="button">
                 <h2>Buttons</h2>
                 <hr />
-                <button class="button">Default</button>
-                <button class="button" disabled>Disabled</button>
+                <button>Default</button>
+                <button disabled>Disabled</button>
             </section>
 
             <section id="progress">
@@ -187,11 +187,11 @@
                 <hr />
                 <section>
                     <strong>Progress with value</strong>
-                    <progress class="progress" value="25" max="100"></progress>
+                    <progress value="25" max="100"></progress>
                 </section>
                 <section>
                     <strong>Progress without value</strong>
-                    <progress class="progress"></progress>
+                    <progress></progress>
                 </section>
             </section>
 
@@ -212,14 +212,14 @@
             <section>
                 <h2>Dialog</h2>
                 <hr />
-                <button class="button" onclick="document.querySelector('dialog').showModal()">Open Dialog</button>
-                <dialog class="dialog">
+                <button onclick="document.querySelector('dialog').showModal()">Open Dialog</button>
+                <dialog>
                     <article class="card">
                         <h3>Dialog Title</h3>
                         <p>Dialog Message</p>
                         <footer>
-                            <button class="button" onclick="document.querySelector('dialog').close()">Cancel</button>
-                            <button class="button" onclick="document.querySelector('dialog').close()">Confirm</button>
+                            <button onclick="document.querySelector('dialog').close()">Cancel</button>
+                            <button onclick="document.querySelector('dialog').close()">Confirm</button>
                         </footer>
                     </article>
                 </dialog>
@@ -247,7 +247,8 @@
                     }
 
                     .e-grid>.row>* {
-                        padding: 1rem;
+                        padding: 0.25rem;
+                        margin: 0.25rem;
                         min-width: 4rem;
                         min-height: 4rem;
                         border-radius: 4px;
@@ -262,13 +263,13 @@
                 </style>
                 <div class="e-grid">
                     <h3>Row</h3>
-                    <div class="row wrap ">
-                        <div class="col left accent padding">left</div>
-                        <div class="col right accent padding">right</div>
-                        <div class="col bottom accent padding">bottom</div>
-                        <div class="col top accent padding">top</div>
-                        <div class="col center accent padding">center</div>
-                        <div class="col middle center accent padding">middle center</div>
+                    <div class="row wrap">
+                        <div class="col left elastic accent">left</div>
+                        <div class="col right elastic accent">right</div>
+                        <div class="col bottom elastic accent">bottom</div>
+                        <div class="col top elastic accent">top</div>
+                        <div class="col center elastic accent">center</div>
+                        <div class="col middle center elastic accent">middle center</div>
                     </div>
                     <h3>Col</h3>
                     <div class="col wrap">
@@ -347,8 +348,7 @@
                 <p>To customize the theme you can overwrite these css variables for light and dark mode.</p>
                 <pre>
             @media (prefers-color-scheme: light) {
-                :root,
-                ::backdrop {
+                :root {
                     --back-hue-0: 0deg;
                     --back-sat-0: 0%;
                     --back-lit-0: 95%;
@@ -485,8 +485,7 @@
                 }
             }
             @media (prefers-color-scheme: dark) {
-                :root,
-                ::backdrop {
+                :root {
                     --back-hue-0: 0deg;
                     --back-sat-0: 0%;
                     --back-lit-0: 5%;

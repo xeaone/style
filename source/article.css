@@ -1,7 +1,10 @@
-.article {
+article {
     --back-lit: var(--back-lit-1);
     --mean-lit: var(--mean-lit-1);
     --fore-lit: var(--fore-lit-1);
+
+    padding: 1rem;
+    display: inline-block;
 
     border-radius: var(--border-radius);
     color: hsl(var(--fore-hue), var(--fore-sat), var(--fore-lit), var(--fore-alp));

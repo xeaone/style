@@ -1,33 +1,35 @@
-.ul,
-.ol {
+ul,
+ol {
     margin: var(--margin);
     padding: var(--padding);
 
-    display: flex;
+    display: inline-block;
+
+    /* display: flex;
     flex-wrap: nowrap;
-    flex-direction: column;
+    flex-direction: column; */
 }
 
-.ul>.li,
-.ol>.li {
+ul>li,
+ol>li {
     counter-increment: count;
 
     margin: var(--margin);
     padding: var(--padding);
 
-    display: flex;
+    /* display: flex;
     flex-wrap: wrap;
     flex-direction: row;
-    align-items: center;
+    align-items: center; */
 }
 
-.ul>.li::before,
-.ol>.li::before {
+ul>li::before,
+ol>li::before {
 
-    align-self: center;
+    /* align-self: center;
     align-items: center;
     display: inline-flex;
-    justify-content: center;
+    justify-content: center; */
 
     width: 1.25rem;
     height: 1.25rem;
@@ -40,10 +42,10 @@
     background: hsl(var(--mean-hue), var(--mean-sat), var(--mean-lit), 10%);
 }
 
-.ul>.li::before {
+ul>li::before {
     content: '';
 }
 
-.ol>.li::before {
+ol>li::before {
     content: counter(count);
 }

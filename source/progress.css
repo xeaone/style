@@ -1,4 +1,4 @@
-.progress {
+progress {
 
     background: none;
     appearance: none;
@@ -7,10 +7,10 @@
 
     border: 0;
 
-    display: flex;
-    font-size: 1rem;
-    align-self: center;
+    /* display: flex; */
+    /* align-self: center; */
 
+    font-size: 1rem;
     min-width: 1rem;
     width: var(--progress-width);
 
@@ -25,23 +25,23 @@
     background-color: hsl(var(--accent-back-hue), var(--accent-back-sat), var(--accent-back-lit), var(--accent-back-alp));
 }
 
-.progress::-moz-progress-bar {
+progress::-moz-progress-bar {
     background-color: hsl(var(--accent-back-hue), var(--accent-back-sat), var(--accent-back-lit), var(--accent-back-alp));
 }
 
-.progress::-webkit-progress-bar {
+progress::-webkit-progress-bar {
     background-color: hsl(var(--accent-back-hue), var(--accent-back-sat), var(--accent-back-lit), var(--accent-back-alp));
 }
 
-.progress::-moz-progress-value {
+progress::-moz-progress-value {
     background-color: hsl(var(--accent-fore-hue), var(--accent-fore-sat), var(--accent-fore-lit), var(--accent-fore-alp));
 }
 
-.progress::-webkit-progress-value {
+progress::-webkit-progress-value {
     background-color: hsl(var(--accent-fore-hue), var(--accent-fore-sat), var(--accent-fore-lit), var(--accent-fore-alp));
 }
 
-.progress:not([value]):after {
+progress:not([value]):after {
 
     content: '';
     position: absolute;

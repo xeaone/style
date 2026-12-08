@@ -1,0 +1,19 @@
+fieldset {
+    margin: 0.25rem;
+    padding: 0.25rem;
+
+    vertical-align: top;
+    display: inline-block;
+
+    border-style: solid;
+    border-radius: var(--border-radius);
+    border-width: var(--input-border-width);
+    border-color: hsl(var(--mean-hue), var(--mean-sat), var(--mean-lit), 10%);
+}
+
+fieldset>:first-child {
+    padding: 0;
+
+    font-size: 1rem;
+    color: hsl(var(--mean-hue), var(--mean-sat), var(--mean-lit), var(--mean-alp));
+}
