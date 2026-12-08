@@ -66,18 +66,15 @@ export default async () => {
             ['row-reverse', 'row-reverse'],
             ['col-reverse', 'column-reverse'],
         ]) {
-            size.result += `.${name}${size.key}`;
-            size.result += `{`;
-            size.result += `display: flex;`;
-            size.result += `flex-direction: ${value};`;
-            size.result += `}\n`;
+            size.result += `.${name}${size.key}, .${name}-children${size.key}>*`;
+            size.result += `{ display: flex; flex-direction: ${value}; }\n`;
         }
 
         size.result += `.first${size.key}{ order: 1; }\n`;
 
         size.result += `.last${size.key}{ order: -1; }\n`;
 
-        size.result += `.elastic${size.key}{ flex: 1 1 auto; }\n`;
+        size.result += `.elastic${size.key}, .elastic-children${size.key}>*{ flex: 1 1 auto; }\n`;
 
         size.result += `.grow${size.key}{ flex-grow: 1; }\n`;
         size.result += `.grow-none${size.key}{ flex-grow: 0; }\n`;
@@ -92,12 +89,18 @@ export default async () => {
         size.result += `.contain${size.key}{ overflow: hidden; text-overflow: ellipsis; }\n`;
 
         size.result += `${sizes.map((s) => `.row${s.key}.top${size.key}`).join(',')}{ align-items: start; align-content: start; }\n`;
-
         size.result += `${sizes.map((s) => `.row${s.key}.bottom${size.key}`).join(',')}{ align-items: end; align-content: end; }\n`;
         size.result += `${sizes.map((s) => `.row${s.key}.middle${size.key}`).join(',')}{ align-items: center; align-content: center; }\n`;
         size.result += `${sizes.map((s) => `.row${s.key}.left${size.key}`).join(',')}{ justify-items: start; justify-content: start; }\n`;
         size.result += `${sizes.map((s) => `.row${s.key}.right${size.key}`).join(',')}{ justify-items: end; justify-content: end; }\n`;
         size.result += `${sizes.map((s) => `.row${s.key}.center${size.key}`).join(',')}{ justify-items: center; justify-content: center; }\n`;
+
+        size.result += `${sizes.map((s) => `.row${s.key} .top-self${size.key}`).join(',')}{ align-self: start; }\n`;
+        size.result += `${sizes.map((s) => `.row${s.key} .bottom-self${size.key}`).join(',')}{ align-self: end; }\n`;
+        size.result += `${sizes.map((s) => `.row${s.key} .middle-self${size.key}`).join(',')}{ align-self: center; }\n`;
+        size.result += `${sizes.map((s) => `.row${s.key} .left-self${size.key}`).join(',')}{ justify-self: start; }\n`;
+        size.result += `${sizes.map((s) => `.row${s.key} .right-self${size.key}`).join(',')}{ justify-self: end; }\n`;
+        size.result += `${sizes.map((s) => `.row${s.key} .center-self${size.key}`).join(',')}{ justify-self: center; }\n`;
 
         size.result += `${sizes.map((s) => `.row${s.key}.reverse${size.key}.top${size.key}`).join(',')}{ align-items: start; align-content: end; }\n`;
         size.result += `${sizes.map((s) => `.row${s.key}.reverse${size.key}.bottom${size.key}`).join(',')}{ align-items: end; align-content: center; }\n`;
@@ -112,6 +115,13 @@ export default async () => {
         size.result += `${sizes.map((s) => `.col${s.key}.left${size.key}`).join(',')}{ align-items: start; align-content: start; }\n`;
         size.result += `${sizes.map((s) => `.col${s.key}.right${size.key}`).join(',')}{ align-items: end; align-content: end; }\n`;
         size.result += `${sizes.map((s) => `.col${s.key}.center${size.key}`).join(',')}{ align-items: center; align-content: center; }\n`;
+
+        size.result += `${sizes.map((s) => `.col${s.key} .top-self${size.key}`).join(',')}{ justify-self: start; }\n`;
+        size.result += `${sizes.map((s) => `.col${s.key} .bottom-self${size.key}`).join(',')}{ justify-self: end; }\n`;
+        size.result += `${sizes.map((s) => `.col${s.key} .middle-self${size.key}`).join(',')}{ justify-self: center; }\n`;
+        size.result += `${sizes.map((s) => `.col${s.key} .left-self${size.key}`).join(',')}{ align-self: start; }\n`;
+        size.result += `${sizes.map((s) => `.col${s.key} .right-self${size.key}`).join(',')}{ align-self: end; }\n`;
+        size.result += `${sizes.map((s) => `.col${s.key} .center-self${size.key}`).join(',')}{ align-self: center; }\n`;
 
         size.result += `${sizes.map((s) => `.col${s.key}.reverse${size.key}.top${size.key}`).join(',')}{ justify-items: end; justify-content: end; }\n`;
         size.result += `${sizes.map((s) => `.col${s.key}.reverse${size.key}.bottom${size.key}`).join(',')}{ justify-items: start; justify-content: start; }\n`;

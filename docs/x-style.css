@@ -1510,6 +1510,12 @@ cite {
 .row.left{ justify-items: start; justify-content: start; }
 .row.right{ justify-items: end; justify-content: end; }
 .row.center{ justify-items: center; justify-content: center; }
+.row .top-self{ align-self: start; }
+.row .bottom-self{ align-self: end; }
+.row .middle-self{ align-self: center; }
+.row .left-self{ justify-self: start; }
+.row .right-self{ justify-self: end; }
+.row .center-self{ justify-self: center; }
 .row.reverse.top{ align-items: start; align-content: end; }
 .row.reverse.bottom{ align-items: end; align-content: center; }
 .row.reverse.middle{ align-items: center; align-content: start; }
@@ -1522,6 +1528,12 @@ cite {
 .col.left{ align-items: start; align-content: start; }
 .col.right{ align-items: end; align-content: end; }
 .col.center{ align-items: center; align-content: center; }
+.col .top-self{ justify-self: start; }
+.col .bottom-self{ justify-self: end; }
+.col .middle-self{ justify-self: center; }
+.col .left-self{ align-self: start; }
+.col .right-self{ align-self: end; }
+.col .center-self{ align-self: center; }
 .col.reverse.top{ justify-items: end; justify-content: end; }
 .col.reverse.bottom{ justify-items: start; justify-content: start; }
 .col.reverse.middle{ justify-items: center; justify-content: center; }
