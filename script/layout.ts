@@ -60,33 +60,35 @@ export default async () => {
     for (const size of sizes) {
         size.result += size.open;
 
+        const utility = (name: string, rules: string) =>
+            `.${name}${size.key}, .${name}-children${size.key}>*{ ${rules} }\n`;
+
         for (const [name, value] of [
             ['row', 'row'],
             ['col', 'column'],
             ['row-reverse', 'row-reverse'],
             ['col-reverse', 'column-reverse'],
         ]) {
-            size.result += `.${name}${size.key}, .${name}-children${size.key}>*`;
-            size.result += `{ display: flex; flex-direction: ${value}; }\n`;
+            size.result += utility(name, `display: flex; flex-direction: ${value};`);
         }
 
-        size.result += `.first${size.key}{ order: 1; }\n`;
+        size.result += utility('first', 'order: 1;');
 
-        size.result += `.last${size.key}{ order: -1; }\n`;
+        size.result += utility('last', 'order: -1;');
 
-        size.result += `.elastic${size.key}, .elastic-children${size.key}>*{ flex: 1 1 auto; }\n`;
+        size.result += utility('elastic', 'flex: 1 1 auto;');
 
-        size.result += `.grow${size.key}{ flex-grow: 1; }\n`;
-        size.result += `.grow-none${size.key}{ flex-grow: 0; }\n`;
+        size.result += utility('grow', 'flex-grow: 1;');
+        size.result += utility('grow-none', 'flex-grow: 0;');
 
-        size.result += `.shrink${size.key}{ flex-shrink: 1; }\n`;
-        size.result += `.shrink-none${size.key}{ flex-shrink: 0; }\n`;
+        size.result += utility('shrink', 'flex-shrink: 1;');
+        size.result += utility('shrink-none', 'flex-shrink: 0;');
 
-        size.result += `.wrap${size.key}{ flex-wrap: wrap; }\n`;
-        size.result += `.wrap-none${size.key}{ flex-wrap: nowrap; }\n`;
+        size.result += utility('wrap', 'flex-wrap: wrap;');
+        size.result += utility('wrap-none', 'flex-wrap: nowrap;');
 
-        size.result += `.flex${size.key}{ display: flex; }\n`;
-        size.result += `.contain${size.key}{ overflow: hidden; text-overflow: ellipsis; }\n`;
+        size.result += utility('flex', 'display: flex;');
+        size.result += utility('contain', 'overflow: hidden; text-overflow: ellipsis;');
 
         size.result += `${sizes.map((s) => `.row${s.key}.top${size.key}`).join(',')}{ align-items: start; align-content: start; }\n`;
         size.result += `${sizes.map((s) => `.row${s.key}.bottom${size.key}`).join(',')}{ align-items: end; align-content: end; }\n`;
@@ -145,96 +147,69 @@ export default async () => {
                     ['evenly', 'space-evenly'],
                     ['between', 'space-between'],
                 ]) {
-                    size.result += `.${aj}-${sci}-${name}${size.key}{ ${aj}-${sci}: ${value}; }\n`;
+                    size.result += utility(`${aj}-${sci}-${name}`, `${aj}-${sci}: ${value};`);
                 }
             }
         }
 
-        size.result += `.between${size.key}`;
-        size.result += `{ justify-content: space-between; }\n`;
+        size.result += utility('between', 'justify-content: space-between;');
 
-        size.result += `.around${size.key}`;
-        size.result += `{ justify-content: space-around; }\n`;
+        size.result += utility('around', 'justify-content: space-around;');
 
-        size.result += `.evenly${size.key}`;
-        size.result += `{ justify-content: space-evenly; }\n`;
+        size.result += utility('evenly', 'justify-content: space-evenly;');
 
-        size.result += `.width-none${size.key}`;
-        size.result += `{ width: 0; }\n`;
+        size.result += utility('width-none', 'width: 0;');
 
-        size.result += `.width-auto${size.key}`;
-        size.result += `{ width: auto; }\n`;
+        size.result += utility('width-auto', 'width: auto;');
 
-        size.result += `.width-stretch${size.key}`;
-        size.result += `{ width: stretch; }\n`;
+        size.result += utility('width-stretch', 'width: stretch;');
 
-        size.result += `.width-fit${size.key}`;
-        size.result += `{ width: fit-content; }\n`;
+        size.result += utility('width-fit', 'width: fit-content;');
 
-        size.result += `.height-none${size.key}`;
-        size.result += `{ height: 0; }\n`;
+        size.result += utility('height-none', 'height: 0;');
 
-        size.result += `.height-auto${size.key}`;
-        size.result += `{ height: auto; }\n`;
+        size.result += utility('height-auto', 'height: auto;');
 
-        size.result += `.height-stretch${size.key}`;
-        size.result += `{ height: stretch; }\n`;
+        size.result += utility('height-stretch', 'height: stretch;');
 
-        size.result += `.height-fit${size.key}`;
-        size.result += `{ height: fit-content; }\n`;
+        size.result += utility('height-fit', 'height: fit-content;');
 
-        size.result += `.basis-none${size.key}`;
-        size.result += `{ flex-basis: 0; }\n`;
+        size.result += utility('basis-none', 'flex-basis: 0;');
 
-        size.result += `.basis-auto${size.key}`;
-        size.result += `{ flex-basis: auto; }\n`;
+        size.result += utility('basis-auto', 'flex-basis: auto;');
 
-        size.result += `.basis-stretch${size.key}`;
-        size.result += `{ flex-basis: stretch; }\n`;
+        size.result += utility('basis-stretch', 'flex-basis: stretch;');
 
-        size.result += `.basis-fit${size.key}`;
-        size.result += `{ flex-basis: fit-content; }\n`;
+        size.result += utility('basis-fit', 'flex-basis: fit-content;');
 
-        size.result += `.margin-none${size.key}`;
-        size.result += `{ margin: 0; }\n`;
+        size.result += utility('margin-none', 'margin: 0;');
 
-        size.result += `.margin-auto${size.key}`;
-        size.result += `{ margin: auto; }\n`;
+        size.result += utility('margin-auto', 'margin: auto;');
 
-        size.result += `.padding-none${size.key}`;
-        size.result += `{ padding: 0; }\n`;
+        size.result += utility('padding-none', 'padding: 0;');
 
-        size.result += `.padding-auto${size.key}`;
-        size.result += `{ padding: auto; }\n`;
+        size.result += utility('padding-auto', 'padding: auto;');
 
-        size.result += `.margin${size.key}`;
-        size.result += `{ margin: 0.25rem; }\n`;
+        size.result += utility('margin', 'margin: 0.25rem;');
 
-        size.result += `.padding${size.key}`;
-        size.result += `{ padding: 0.25rem; }\n`;
+        size.result += utility('padding', 'padding: 0.25rem;');
 
         for (let i = 0; i < units.length; i++) {
             const unit = units[i];
             const fontScale = units.length / (units.length / 2);
             const fontAdjusted = unit / fontScale < 0.9 ? 0.9 : unit / fontScale;
 
-            size.result += `.font-${unit}${size.key}`;
-            size.result += `{ font-size: ${fontAdjusted}rem; }\n`;
+            size.result += utility(`font-${unit}`, `font-size: ${fontAdjusted}rem;`);
 
-            size.result += `.margin-${unit}${size.key}`;
-            size.result += `{ margin: ${unit / units.length}rem; }\n`;
+            size.result += utility(`margin-${unit}`, `margin: ${unit / units.length}rem;`);
 
-            size.result += `.padding-${unit}${size.key}`;
-            size.result += `{ padding: ${unit / units.length}rem; }\n`;
+            size.result += utility(`padding-${unit}`, `padding: ${unit / units.length}rem;`);
 
-            size.result += `.width-${unit}${size.key}`;
-            size.result += `{ width: ${unit * (100 / units.length)}%; }\n`;
+            size.result += utility(`width-${unit}`, `width: ${unit * (100 / units.length)}%;`);
 
-            size.result += `.height-${unit}${size.key}`;
-            size.result += `{ height: ${unit * (100 / units.length)}%; }\n`;
+            size.result += utility(`height-${unit}`, `height: ${unit * (100 / units.length)}%;`);
 
-            size.result += `.basis-${unit}${size.key}`;
-            size.result += `{ flex-basis: ${unit * (100 / units.length)}%; }\n`;
+            size.result += utility(`basis-${unit}`, `flex-basis: ${unit * (100 / units.length)}%;`);
         }
 
         size.result += size.close;
