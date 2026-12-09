@@ -2,6 +2,7 @@
 @import './color.css';
 @import './list.css';
 @import './fieldset.css';
+@import './table.css';
 @import './label.css';
 @import './input.css';
 @import './range.css';
@@ -14,9 +15,3 @@
 @import './element.css';
 @import './utility.css';
 @import './layout.css';
-
-/* @media screen and (max-width: 65em) {
-    body>main {
-        padding: 1vh 2vw;
-    }
-} */

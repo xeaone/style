@@ -18,14 +18,15 @@
 }
 
 .border {
-    border-width: var(--border-width);
-    border-style: var(--border-style);
-    border-radius: var(--border-radius);
+    border-width: 2px;
+    border-radius: 4px;
+    border-style: solid;
     border-color: var(--mean);
 }
 
 .border-bottom {
-    border-bottom: 2px solid var(--mean);
+    border: 2px solid transparent;
+    border-bottom-color: var(--mean);
 }
 
 .table-scroll {
