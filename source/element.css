@@ -80,6 +80,7 @@ strong {
 
 small {
     font-size: 0.9em;
+    color: var(--mean);
     font-weight: normal;
 }
 

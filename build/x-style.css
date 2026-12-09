@@ -27,26 +27,26 @@
     --mean-3: light-dark(hsl(0deg 0% 50%), hsl(0deg 0% 20%));
     --fore-3: light-dark(hsl(0deg 0% 15%), hsl(0deg 0% 95%));
 
-    --red-back: light-dark(hsl(0deg 50% 85%), hsl(0deg 60% 15%));
-    --red-fore: light-dark(hsl(0deg 50% 15%), hsl(0deg 60% 85%));
+    --red-back: light-dark(hsl(0deg 70% 90%), hsl(0deg 70% 30%));
+    --red-fore: light-dark(hsl(0deg 70% 30%), hsl(0deg 70% 90%));
 
-    --orange-back: light-dark(hsl(30deg 50% 80%), hsl(30deg 60% 20%));
-    --orange-fore: light-dark(hsl(30deg 50% 20%), hsl(30deg 60% 80%));
+    --orange-back: light-dark(hsl(40deg 70% 90%), hsl(40 70% 30%));
+    --orange-fore: light-dark(hsl(40deg 70% 30%), hsl(40deg 70% 90%));
 
-    --yellow-back: light-dark(hsl(50deg 50% 80%), hsl(50deg 60% 20%));
-    --yellow-fore: light-dark(hsl(50deg 50% 20%), hsl(50deg 60% 80%));
+    --yellow-back: light-dark(hsl(60deg 70% 90%), hsl(60deg 70% 30%));
+    --yellow-fore: light-dark(hsl(60deg 70% 30%), hsl(60deg 70% 90%));
 
-    --green-back: light-dark(hsl(150deg 50% 80%), hsl(150deg 60% 20%));
-    --green-fore: light-dark(hsl(150deg 50% 20%), hsl(150deg 60% 80%));
+    --green-back: light-dark(hsl(150deg 70% 90%), hsl(150deg 70% 30%));
+    --green-fore: light-dark(hsl(150deg 70% 30%), hsl(150deg 70% 90%));
 
-    --blue-back: light-dark(hsl(215deg 50% 80%), hsl(215deg 60% 20%));
-    --blue-fore: light-dark(hsl(215deg 50% 20%), hsl(215deg 60% 80%));
+    --blue-back: light-dark(hsl(215deg 70% 90%), hsl(215deg 70% 30%));
+    --blue-fore: light-dark(hsl(215deg 70% 30%), hsl(215deg 70% 90%));
 
-    --purple-back: light-dark(hsl(270deg 50% 80%), hsl(270deg 60% 20%));
-    --purple-fore: light-dark(hsl(270deg 50% 20%), hsl(270deg 60% 80%));
+    --purple-back: light-dark(hsl(270deg 70% 90%), hsl(270deg 70% 30%));
+    --purple-fore: light-dark(hsl(270deg 70% 30%), hsl(270deg 70% 90%));
 
-    --pink-back: light-dark(hsl(300deg 50% 80%), hsl(300deg 60% 20%));
-    --pink-fore: light-dark(hsl(300deg 50% 20%), hsl(300deg 60% 80%));
+    --pink-back: light-dark(hsl(300deg 70% 90%), hsl(300deg 70% 30%));
+    --pink-fore: light-dark(hsl(300deg 70% 30%), hsl(300deg 70% 90%));
 
 
     --back: var(--back-0);
@@ -264,8 +264,6 @@ background: var(--accent-back);
     color: var(--fore);
     background: var(--back);
 }
-
-
 
 .orange,
 .orange-children>* {
@@ -1020,6 +1018,7 @@ strong {
 
 small {
     font-size: 0.9em;
+    color: var(--mean);
     font-weight: normal;
 }
 
