@@ -19,10 +19,10 @@ button {
     color: var(--fore);
     background: var(--back);
 
+    border-width: 2px;
+    border-radius: 16px;
+    border-style: 'solid';
     border-color: transparent;
-    border-width: var(--button-border-width);
-    border-style: var(--button-border-style);
-    border-radius: var(--button-border-radius);
 }
 
 /* a {
@@ -68,9 +68,6 @@ button:focus:not([disabled]),
 button:focus-within:not([disabled]),
 button:focus-visible:not([disabled]) {
     cursor: pointer;
-
-    border-radius: var(--button-border-radius-active);
-
-    color: var(--accent-fore);
-    background: var(--accent-back);
+    color: color-mix(var(--accent-fore) 50%, var(--fore) 50%);
+    background: color-mix(var(--accent-back) 50%, var(--back) 50%);
 }

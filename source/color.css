@@ -73,6 +73,14 @@
     --accent-fore: var(--success-fore);
 }
 
+/* button.red {
+    --accent-fore: var(--red-fore);
+    --accent-back: var(--red-back);
+    color: var(--accent-fore);
+background: var(--accent-back);
+}
+
+*/
 /*
     fill
 */
