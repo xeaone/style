@@ -10,49 +10,63 @@
 
 :root {
 
-    color-scheme: light dark;
 
     --back-0: light-dark(hsl(0deg 0% 95%), hsl(0deg 0% 5%));
     --mean-0: light-dark(hsl(0deg 0% 30%), hsl(0deg 0% 65%));
     --fore-0: light-dark(hsl(0deg 0% 5%), hsl(0deg 0% 90%));
+
     --back-1: light-dark(hsl(0deg 0% 90%), hsl(0deg 0% 10%));
     --mean-1: light-dark(hsl(0deg 0% 25%), hsl(0deg 0% 65%));
     --fore-1: light-dark(hsl(0deg 0% 10%), hsl(0deg 0% 90%));
+
     --back-2: light-dark(hsl(0deg 0% 90%), hsl(0deg 0% 20%));
     --mean-2: light-dark(hsl(0deg 0% 50%), hsl(0deg 0% 30%));
     --fore-2: light-dark(hsl(0deg 0% 20%), hsl(0deg 0% 90%));
+
     --back-3: light-dark(hsl(0deg 0% 85%), hsl(0deg 0% 30%));
     --mean-3: light-dark(hsl(0deg 0% 50%), hsl(0deg 0% 20%));
     --fore-3: light-dark(hsl(0deg 0% 15%), hsl(0deg 0% 95%));
 
     --red-back: light-dark(hsl(0deg 50% 85%), hsl(0deg 60% 15%));
     --red-fore: light-dark(hsl(0deg 50% 15%), hsl(0deg 60% 85%));
+
     --orange-back: light-dark(hsl(30deg 50% 80%), hsl(30deg 60% 20%));
     --orange-fore: light-dark(hsl(30deg 50% 20%), hsl(30deg 60% 80%));
+
     --yellow-back: light-dark(hsl(50deg 50% 80%), hsl(50deg 60% 20%));
     --yellow-fore: light-dark(hsl(50deg 50% 20%), hsl(50deg 60% 80%));
+
     --green-back: light-dark(hsl(150deg 50% 80%), hsl(150deg 60% 20%));
     --green-fore: light-dark(hsl(150deg 50% 20%), hsl(150deg 60% 80%));
+
     --blue-back: light-dark(hsl(215deg 50% 80%), hsl(215deg 60% 20%));
     --blue-fore: light-dark(hsl(215deg 50% 20%), hsl(215deg 60% 80%));
+
     --purple-back: light-dark(hsl(270deg 50% 80%), hsl(270deg 60% 20%));
     --purple-fore: light-dark(hsl(270deg 50% 20%), hsl(270deg 60% 80%));
+
     --pink-back: light-dark(hsl(300deg 50% 80%), hsl(300deg 60% 20%));
     --pink-fore: light-dark(hsl(300deg 50% 20%), hsl(300deg 60% 80%));
-    --backdrop-background: light-dark(hsl(0deg 0% 30% / 50%), hsl(0deg 0% 70% / 50%));
+
 
     --back: var(--back-0);
-    --mean: var(--mean-0);
+    /* --mean: var(--mean-0); */
     --fore: var(--fore-0);
+
+    --mean: color-mix(var(--back) 40%, var(--fore) 60%);
+
     --accent-back: var(--back-3);
     --accent-fore: var(--fore-3);
 
     --error-back: var(--red-back);
     --error-fore: var(--red-fore);
+
     --warn-back: var(--yellow-back);
     --warn-fore: var(--yellow-fore);
+
     --safe-back: var(--blue-back);
     --safe-fore: var(--blue-fore);
+
     --success-back: var(--green-back);
     --success-fore: var(--green-fore);
 
@@ -76,8 +90,6 @@
     --margin: 0.25rem;
     --padding: 0.25rem;
 
-    --backdrop-filter: blur(10px);
-
     /* border */
     --border-width: 2px;
     --border-radius: 3px;
@@ -86,17 +98,12 @@
     --border-style-disabled: dotted;
     /* border */
 
-    --main-margin: 0;
-    --main-padding: 2vh 15vw;
-
     /* input */
     --input-border-width: var(--border-width);
     --input-border-radius: var(--border-radius);
     /* input */
 
     /* button */
-    --button-margin: 0.15rem;
-    --button-padding: 0.5rem;
     --button-border-radius: 1rem;
     --button-border-width: var(--border-width);
     --button-border-style: var(--border-style);
@@ -106,10 +113,10 @@
     /* button */
 
     /* dialog */
+    --dialog-backdrop-filter: blur(10px);
     --dialog-border-radius: var(--border-radius);
     --dialog-backdrop-transition: var(--transition);
-    --dialog-backdrop-filter: var(--backdrop-filter);
-    --dialog-backdrop-background: var(--backdrop-background);
+    --dialog-backdrop-background: color-mix(var(--fore), transparent 80%);
     /* dialog */
 
     /* details */
@@ -125,8 +132,6 @@
     --progress-fore: var(--accent-fore);
     --progress-back: var(--accent-back);
     /* progress */
-
-    --hr-height: 2px;
 
     --icon-down: polygon(12% 25%, 50% 55%, 88% 25%, 100% 40%, 50% 80%, 0% 40%);
     --icon-up: polygon(0% 70%, 50% 25%, 100% 70%, 85% 85%, 50% 55%, 15% 85%);
@@ -144,6 +149,7 @@
     width: stretch;
     height: stretch;
 
+    color-scheme: light dark;
 }
 
 template,
@@ -170,6 +176,11 @@ template,
 /*
     accent
 */
+
+.accent-default {
+    --accent-back: var(--back-3);
+    --accent-fore: var(--fore-3);
+}
 
 .accent-red {
     --accent-back: var(--red-back);
@@ -674,6 +685,7 @@ input[type=checkbox]:disabled:checked {
     background: color-mix(in srgb, var(--mean) 30%, transparent);
 }
 
+a,
 button {
     border: none;
     outline: none;
@@ -681,11 +693,14 @@ button {
     user-select: none;
     text-decoration: none;
 
+    margin: 0;
+    padding: 0;
     cursor: pointer;
     font-size: 1rem;
+    display: inline-block;
 
-    margin: var(--button-margin);
-    padding: var(--button-padding);
+    margin: 0.25rem;
+    padding: 0.5rem;
     transition: var(--transition);
 
     color: var(--fore);
@@ -697,19 +712,43 @@ button {
     border-radius: var(--button-border-radius);
 }
 
-button:not([disabled])>:first-child {
-    color: var(--accent-fore);
+/* a {
+    margin: var(--a-margin);
+    padding: var(--a-padding);
 }
 
+button {
+    margin: var(--button-margin);
+    padding: var(--button-padding);
+} */
 
+a>*,
+button>* {
+    vertical-align: middle;
+}
+
+/* a:not([disabled])>:first-child,
+button:not([disabled])>:first-child {
+    color: var(--accent-fore);
+} */
+
+
+a:disabled,
 button:disabled {
     cursor: not-allowed;
+
     border-style: var(--button-border-style-disabled);
     border-width: var(--button-border-width-disabled);
+
     color: var(--mean);
     border-color: var(--mean);
 }
 
+a:hover:not([disabled]),
+a:active:not([disabled]),
+a:focus:not([disabled]),
+a:focus-within:not([disabled]),
+a:focus-visible:not([disabled]),
 button:hover:not([disabled]),
 button:active:not([disabled]),
 button:focus:not([disabled]),
@@ -727,10 +766,13 @@ dialog {
     border: none;
     overflow: auto;
 
+    margin: auto;
     padding: 1rem;
+    border-radius: 4px;
 
     max-width: stretch;
     max-height: stretch;
+    background: var(--back);
 }
 
 dialog::backdrop {
@@ -918,15 +960,14 @@ pre {
 }
 
 hr {
-    width: stretch;
-    height: var(--hr-height);
-
     padding: 0;
+    height: 2px;
     border: none;
-    margin: 0.25rem;
-
-    border-radius: var(--border-radius);
-    background: color-mix(in srgb, var(--mean) 10%, transparent);
+    width: stretch;
+    display: block;
+    border-radius: 2px;
+    margin: 0.25rem 0.1rem;
+    background: color-mix(var(--back) 50%, var(--fore) 50%);
 }
 
 img {
@@ -951,12 +992,13 @@ figcaption {
 
 blockquote {
     border-right: none;
-    border-left: 0.25rem solid color-mix(in srgb, var(--mean) 20%, transparent);
-    border-inline-start: 0.25rem solid color-mix(in srgb, var(--mean) 20%, transparent);
     border-inline-end: none;
+    border-left: 0.25rem solid var(--mean);
+    border-inline-start: 0.25rem solid var(--mean);
 }
 
 cite {
+    font-style: italic;
     color: var(--mean);
 }
 
@@ -964,17 +1006,9 @@ del {
     color: var(--red-fore);
 }
 
-cite {
-    font-size: inherit;
-    font-style: italic;
-}
-
 strong {
+    font-weight: 1rem;
     font-weight: bold;
-}
-
-sub {
-    color: var(--mean);
 }
 
 small {
@@ -982,9 +1016,24 @@ small {
     font-weight: normal;
 }
 
+var {
+    padding: 0.1rem;
+    font-size: 1.25rem;
+    font-style: normal;
+}
+
+sub {
+    padding: 0.1rem;
+    font-size: 1rem;
+    color: var(--mean);
+    font-style: normal;
+}
+
+
 s {
     font-size: 1rem;
 }
+
 
 .lowercase {
     text-transform: lowercase;
@@ -1016,6 +1065,15 @@ s {
     border-bottom: 2px solid var(--mean);
 }
 
+.table-scroll {
+    display: block;
+    overflow: scroll;
+    width: 100%;
+    height: 100%;
+    max-width: 100%;
+    max-height: 100%;
+}
+
 .row, .row-children>*{ display: flex; flex-direction: row; }
 .col, .col-children>*{ display: flex; flex-direction: column; }
 .row-reverse, .row-reverse-children>*{ display: flex; flex-direction: row-reverse; }
@@ -1023,6 +1081,7 @@ s {
 .first, .first-children>*{ order: 1; }
 .last, .last-children>*{ order: -1; }
 .elastic, .elastic-children>*{ flex: 1 1 auto; }
+.stretch, .stretch-children>*{ flex: 1 1 stretch; }
 .grow, .grow-children>*{ flex-grow: 1; }
 .grow-none, .grow-none-children>*{ flex-grow: 0; }
 .shrink, .shrink-children>*{ flex-shrink: 1; }

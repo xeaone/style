@@ -1,3 +1,4 @@
+a,
 button {
     border: none;
     outline: none;
@@ -5,11 +6,14 @@ button {
     user-select: none;
     text-decoration: none;
 
+    margin: 0;
+    padding: 0;
     cursor: pointer;
     font-size: 1rem;
+    display: inline-block;
 
-    margin: var(--button-margin);
-    padding: var(--button-padding);
+    margin: 0.25rem;
+    padding: 0.5rem;
     transition: var(--transition);
 
     color: var(--fore);
@@ -21,19 +25,43 @@ button {
     border-radius: var(--button-border-radius);
 }
 
-button:not([disabled])>:first-child {
-    color: var(--accent-fore);
+/* a {
+    margin: var(--a-margin);
+    padding: var(--a-padding);
 }
 
+button {
+    margin: var(--button-margin);
+    padding: var(--button-padding);
+} */
 
+a>*,
+button>* {
+    vertical-align: middle;
+}
+
+/* a:not([disabled])>:first-child,
+button:not([disabled])>:first-child {
+    color: var(--accent-fore);
+} */
+
+
+a:disabled,
 button:disabled {
     cursor: not-allowed;
+
     border-style: var(--button-border-style-disabled);
     border-width: var(--button-border-width-disabled);
+
     color: var(--mean);
     border-color: var(--mean);
 }
 
+a:hover:not([disabled]),
+a:active:not([disabled]),
+a:focus:not([disabled]),
+a:focus-within:not([disabled]),
+a:focus-visible:not([disabled]),
 button:hover:not([disabled]),
 button:active:not([disabled]),
 button:focus:not([disabled]),

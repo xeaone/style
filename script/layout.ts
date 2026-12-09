@@ -77,6 +77,7 @@ export default async () => {
         size.result += utility('last', 'order: -1;');
 
         size.result += utility('elastic', 'flex: 1 1 auto;');
+        size.result += utility('stretch', 'flex: 1 1 stretch;');
 
         size.result += utility('grow', 'flex-grow: 1;');
         size.result += utility('grow-none', 'flex-grow: 0;');

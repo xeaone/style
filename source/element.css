@@ -27,15 +27,14 @@ pre {
 }
 
 hr {
-    width: stretch;
-    height: var(--hr-height);
-
     padding: 0;
+    height: 2px;
     border: none;
-    margin: 0.25rem;
-
-    border-radius: var(--border-radius);
-    background: color-mix(in srgb, var(--mean) 10%, transparent);
+    width: stretch;
+    display: block;
+    border-radius: 2px;
+    margin: 0.25rem 0.1rem;
+    background: color-mix(var(--back) 50%, var(--fore) 50%);
 }
 
 img {
@@ -60,15 +59,44 @@ figcaption {
 
 blockquote {
     border-right: none;
-    border-left: 0.25rem solid color-mix(in srgb, var(--mean) 20%, transparent);
-    border-inline-start: 0.25rem solid color-mix(in srgb, var(--mean) 20%, transparent);
     border-inline-end: none;
+    border-left: 0.25rem solid var(--mean);
+    border-inline-start: 0.25rem solid var(--mean);
 }
 
 cite {
+    font-style: italic;
     color: var(--mean);
 }
 
 del {
     color: var(--red-fore);
+}
+
+strong {
+    font-weight: 1rem;
+    font-weight: bold;
+}
+
+small {
+    font-size: 0.9em;
+    font-weight: normal;
+}
+
+var {
+    padding: 0.1rem;
+    font-size: 1.25rem;
+    font-style: normal;
+}
+
+sub {
+    padding: 0.1rem;
+    font-size: 1rem;
+    color: var(--mean);
+    font-style: normal;
+}
+
+
+s {
+    font-size: 1rem;
 }

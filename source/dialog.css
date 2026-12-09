@@ -2,7 +2,9 @@ dialog {
     border: none;
     overflow: auto;
 
+    margin: auto;
     padding: 1rem;
+    border-radius: 4px;
 
     max-width: stretch;
     max-height: stretch;

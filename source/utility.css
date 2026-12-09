@@ -1,25 +1,3 @@
-cite {
-    font-size: inherit;
-    font-style: italic;
-}
-
-strong {
-    font-weight: bold;
-}
-
-sub {
-    color: var(--mean);
-}
-
-small {
-    font-size: 0.9em;
-    font-weight: normal;
-}
-
-s {
-    font-size: 1rem;
-}
-
 .lowercase {
     text-transform: lowercase;
 }
@@ -48,4 +26,13 @@ s {
 
 .border-bottom {
     border-bottom: 2px solid var(--mean);
+}
+
+.table-scroll {
+    display: block;
+    overflow: scroll;
+    width: 100%;
+    height: 100%;
+    max-width: 100%;
+    max-height: 100%;
 }

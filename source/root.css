@@ -50,8 +50,11 @@
 
 
     --back: var(--back-0);
-    --mean: var(--mean-0);
+    /* --mean: var(--mean-0); */
     --fore: var(--fore-0);
+
+    --mean: color-mix(var(--back) 40%, var(--fore) 60%);
+
     --accent-back: var(--back-3);
     --accent-fore: var(--fore-3);
 
@@ -66,8 +69,6 @@
 
     --success-back: var(--green-back);
     --success-fore: var(--green-fore);
-
-    --backdrop-background: light-dark(hsl(0deg 0% 30% / 50%), hsl(0deg 0% 70% / 50%));
 
     --transition:
         linear color 150ms,
@@ -97,17 +98,12 @@
     --border-style-disabled: dotted;
     /* border */
 
-    --main-margin: 0;
-    --main-padding: 2vh 15vw;
-
     /* input */
     --input-border-width: var(--border-width);
     --input-border-radius: var(--border-radius);
     /* input */
 
     /* button */
-    --button-margin: 0.15rem;
-    --button-padding: 0.5rem;
     --button-border-radius: 1rem;
     --button-border-width: var(--border-width);
     --button-border-style: var(--border-style);
@@ -136,8 +132,6 @@
     --progress-fore: var(--accent-fore);
     --progress-back: var(--accent-back);
     /* progress */
-
-    --hr-height: 2px;
 
     --icon-down: polygon(12% 25%, 50% 55%, 88% 25%, 100% 40%, 50% 80%, 0% 40%);
     --icon-up: polygon(0% 70%, 50% 25%, 100% 70%, 85% 85%, 50% 55%, 15% 85%);

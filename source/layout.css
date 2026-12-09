@@ -5,6 +5,7 @@
 .first, .first-children>*{ order: 1; }
 .last, .last-children>*{ order: -1; }
 .elastic, .elastic-children>*{ flex: 1 1 auto; }
+.stretch, .stretch-children>*{ flex: 1 1 stretch; }
 .grow, .grow-children>*{ flex-grow: 1; }
 .grow-none, .grow-none-children>*{ flex-grow: 0; }
 .shrink, .shrink-children>*{ flex-shrink: 1; }
