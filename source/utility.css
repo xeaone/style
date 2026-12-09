@@ -25,6 +25,7 @@
 }
 
 .border-bottom {
+    border-radius: 3px;
     border: 2px solid transparent;
     border-bottom-color: var(--mean);
 }
