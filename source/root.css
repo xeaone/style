@@ -1,11 +1,7 @@
-* {
-
-    max-width: stretch;
-    max-height: stretch;
-
+*,
+*::before,
+*::after {
     box-sizing: border-box;
-
-    text-rendering: optimizeLegibility;
 }
 
 :root {
@@ -145,14 +141,20 @@
 
     margin: 0;
     padding: 0;
+
     min-width: 100%;
     min-height: 100%;
 
-    width: stretch;
-    height: stretch;
+    /* min-width: 100vw; */
+    /* min-height: 100vh; */
+
+    /* width: stretch; */
+    /* height: stretch; */
 
     color-scheme: light dark;
 }
+
+
 
 body {
     margin: 0;
